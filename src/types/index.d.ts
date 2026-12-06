@@ -1,24 +1,4 @@
-import React from 'react';
 import { type IconType } from 'react-icons';
-
-export interface DefaultPageProps {
-  className?: string;
-  childrenClassName?: string;
-  children?: React.ReactNode;
-  HtmlTag?: keyof JSX.IntrinsicElements;
-  starfield?: boolean;
-}
-
-export interface LinkProps {
-  to: string;
-  leftIcon?: React.ReactElement;
-  rightIcon?: React.ReactElement;
-  size?: 'sm' | 'base' | 'lg' | 'xl';
-  variant?: 'primary' | 'link' | 'icon-button';
-  children?: React.ReactNode;
-  external?: boolean;
-  className?: string;
-}
 
 export interface ProjectCardProps {
   id: string;
@@ -28,12 +8,10 @@ export interface ProjectCardProps {
   deployedAppUrl?: string;
   technologiesUsed: Array<string>;
   thumbnail?: string;
-}
-
-export interface StarfieldProps {
-  speed?: number;
-  className?: string;
+  /** Per-project color: drives the corner wash and the badge glow. */
   color?: string;
+  /** The source code exists but is not public, so no repo link is shown. */
+  privateRepo?: boolean;
 }
 
 export interface TechnologyCardProps {

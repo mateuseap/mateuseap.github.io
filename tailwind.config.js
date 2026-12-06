@@ -1,39 +1,25 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   darkMode: ['class', '[data-theme="dark"]'],
-  content: [
-    'node_modules/flowbite-react/**/*.{js,jsx,ts,tsx}',
-    './index.html',
-    './src/**/*.{js,ts,jsx,tsx}',
-  ],
+  content: ['./public/index.html', './src/**/*.{js,jsx,ts,tsx}'],
   theme: {
     extend: {
+      // Tokens live in src/index.css as CSS custom properties, one set per theme.
       colors: {
+        canvas: 'var(--canvas)',
+        surface: 'var(--surface)',
+        'surface-2': 'var(--surface-2)',
+        line: 'var(--border)',
+        'line-strong': 'var(--border-strong)',
+        ink: 'var(--text)',
+        muted: 'var(--muted)',
+        faint: 'var(--faint)',
         accent: {
-          DEFAULT: '#0f7a63',
-          dark: '#35d0a5',
-          muted: '#5ba3b0',
-        },
-        ground: '#f4f7f6',
-        surface: {
-          DEFAULT: '#ffffff',
-          dark: '#17201d',
-        },
-        base: {
-          DEFAULT: '#f4f7f6',
-          dark: '#101715',
-        },
-        ink: {
-          DEFAULT: '#131d1a',
-          dark: '#e3ece9',
-        },
-        muted: {
-          DEFAULT: '#5c6b66',
-          dark: '#8fa39c',
-        },
-        line: {
-          DEFAULT: '#d5ddda',
-          dark: '#2a3733',
+          DEFAULT: 'var(--accent)',
+          hover: 'var(--accent-hover)',
+          light: 'var(--accent-light)',
+          ink: 'var(--accent-ink)',
+          text: 'var(--accent-text)',
         },
       },
       fontFamily: {
@@ -46,6 +32,7 @@ module.exports = {
           'sans-serif',
         ],
         mono: [
+          'JetBrains Mono',
           'ui-monospace',
           'SFMono-Regular',
           'Menlo',
@@ -55,5 +42,4 @@ module.exports = {
       },
     },
   },
-  plugins: [require('flowbite/plugin')],
 };
