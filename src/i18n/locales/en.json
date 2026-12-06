@@ -5,41 +5,54 @@
     "toggleThemeToLight": "Switch to light theme",
     "changeLanguage": "Change language"
   },
+  "nav": {
+    "label": "Main",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "skip": "Skip to content"
+  },
   "hero": {
     "bio": "Passionate about coding and committed to using technology to assist and empower others, I actively seek out opportunities to collaborate and innovate.",
     "role": "Software Engineer",
     "education": "B.Sc. Student of Computer Science @ CIn/UFPE",
-    "location": "Pernambuco, Brazil"
+    "location": "Pernambuco, Brazil",
+    "profiles": "Profiles"
   },
   "skills": {
-    "title": "My Skills",
+    "title": "Skills",
     "languages": "Programming Languages",
     "frameworks": "Frameworks & Technologies",
-    "platform": "Platform & DevOps"
+    "platform": "Platform & DevOps",
+    "eyebrow": "Toolbox"
   },
   "projects": {
-    "title": "My Projects",
+    "title": "Projects",
     "live": "Live",
     "code": "Code",
     "seeMore": "See more of my projects at",
     "items": {
       "homelab": "Self-hosted GitOps platform running k3s on a single VPS, with declarative ArgoCD deployments and end-to-end observability.",
       "chesskernel": "Real-time multiplayer chess platform with live games, matchmaking and Stockfish-powered analysis.",
+      "capoaberto": "Vehicle history lookup by license plate: restrictions, liens, theft and auction records, debts and fines in a clear report with source and date. A production SaaS with Pix payments, separate web and API services, and a staging environment.",
+      "gabarito": "Free practice exams in the real test format, with a timer and explained answers. No signup required.",
       "pixelhub": "Gather-style 2D virtual world where players move around a map and talk through proximity-based voice chat.",
       "mixtape": "An open, no-login library of interactive 3D sound equipment: an MP3 click-wheel player and a CD player, built with Three.js and a Node.js/Express backend.",
-      "2048": "My rendition of the classic single-player sliding tile puzzle game.",
-      "chess": "The classic chess game, built from scratch in Python.",
-      "festalab": "A user management dashboard with registration, editing, deletion, listing, pagination and search.",
-      "frogNinja": "An engaging 2D platformer featuring a frog, packed with jumps, obstacles and surprises.",
-      "oncase": "A web application for managing user data and presenting it through an interactive dashboard.",
       "domino": "A real-time multiplayer Domino game for two players, built with React and Flask-SocketIO.",
-      "palavrinha": "A word-guessing game inspired by Wordle, designed for Portuguese speakers."
-    }
+      "palavrinha": "A word-guessing game inspired by Wordle, designed for Portuguese speakers.",
+      "frogNinja": "An engaging 2D platformer featuring a frog, packed with jumps, obstacles and surprises."
+    },
+    "eyebrow": "Selected work",
+    "visit": "Visit",
+    "stack": "Technologies",
+    "private": "Private repository"
   },
   "footer": {
     "connect": "Connect",
     "getInTouch": "Get in touch",
     "contact": "Contact me",
-    "cv": "View my CV"
+    "cv": "View my CV",
+    "pitch": "Open to interesting projects and conversations. Say hello.",
+    "rights": "All rights reserved."
   }
 }

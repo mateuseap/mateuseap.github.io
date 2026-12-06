@@ -14,10 +14,10 @@ function Logo({ size = 36, className = '' }: LogoProps) {
       height={size}
       className={className}
     >
-      <rect width='64' height='64' rx='15' fill='#0f7a63' />
+      <rect width='64' height='64' rx='15' fill='#ff4d00' />
       <path
         d='M15 47V19h6.5L32 34l10.5-15H49v28h-7.2V31.5L32 45l-9.8-13.5V47z'
-        fill='#fff'
+        fill='#0a0a0a'
       />
     </svg>
   );
