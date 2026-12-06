@@ -5,41 +5,54 @@
     "toggleThemeToLight": "Cambiar al tema claro",
     "changeLanguage": "Cambiar idioma"
   },
+  "nav": {
+    "label": "Principal",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto",
+    "skip": "Saltar al contenido"
+  },
   "hero": {
     "bio": "Apasionado por la programación y comprometido con usar la tecnología para ayudar y potenciar a los demás, busco activamente oportunidades para colaborar e innovar.",
     "role": "Ingeniero de Software",
     "education": "Estudiante de Ingeniería en Ciencias de la Computación @ CIn/UFPE",
-    "location": "Pernambuco, Brasil"
+    "location": "Pernambuco, Brasil",
+    "profiles": "Perfiles"
   },
   "skills": {
-    "title": "Mis Habilidades",
+    "title": "Habilidades",
     "languages": "Lenguajes de Programación",
     "frameworks": "Frameworks y Tecnologías",
-    "platform": "Plataforma y DevOps"
+    "platform": "Plataforma y DevOps",
+    "eyebrow": "Herramientas"
   },
   "projects": {
-    "title": "Mis Proyectos",
-    "live": "Sitio",
+    "title": "Proyectos",
+    "live": "En vivo",
     "code": "Código",
     "seeMore": "Ve más de mis proyectos en",
     "items": {
       "homelab": "Plataforma GitOps autoalojada que ejecuta k3s en un único VPS, con despliegues declarativos mediante ArgoCD y observabilidad completa.",
       "chesskernel": "Plataforma de ajedrez multijugador en tiempo real con partidas en vivo, emparejamiento y análisis con Stockfish.",
+      "capoaberto": "Consulta del historial de un vehículo por placa: restricciones, gravámenes, robo y hurto, subastas, deudas y multas en un informe claro, con fuente y fecha. Un SaaS en producción con pagos por Pix, servicios web y API separados, y un entorno de staging.",
+      "gabarito": "Simulacros gratuitos en el formato real del examen, con temporizador y respuestas explicadas. Sin registro.",
       "pixelhub": "Mundo virtual 2D al estilo Gather, donde los jugadores se mueven por el mapa y hablan mediante chat de voz por proximidad.",
       "mixtape": "Una biblioteca abierta y sin inicio de sesión de equipos de sonido 3D interactivos: un reproductor MP3 de rueda de clics y un reproductor de CD, construida con Three.js y un backend en Node.js/Express.",
-      "2048": "Mi versión del clásico juego de rompecabezas de deslizar fichas para un jugador.",
-      "chess": "El clásico juego de ajedrez, construido desde cero en Python.",
-      "festalab": "Un panel de gestión de usuarios con registro, edición, eliminación, listado, paginación y búsqueda.",
-      "frogNinja": "Un atractivo juego de plataformas 2D protagonizado por una rana, lleno de saltos, obstáculos y sorpresas.",
-      "oncase": "Una aplicación web para gestionar datos de usuarios y presentarlos en un panel interactivo.",
       "domino": "Un juego de Dominó multijugador en tiempo real para dos jugadores, hecho con React y Flask-SocketIO.",
-      "palavrinha": "Un juego de adivinar palabras inspirado en Wordle, diseñado para hablantes de portugués."
-    }
+      "palavrinha": "Un juego de adivinar palabras inspirado en Wordle, diseñado para hablantes de portugués.",
+      "frogNinja": "Un atractivo juego de plataformas 2D protagonizado por una rana, lleno de saltos, obstáculos y sorpresas."
+    },
+    "eyebrow": "Trabajo seleccionado",
+    "visit": "Visitar",
+    "stack": "Tecnologías",
+    "private": "Repositorio privado"
   },
   "footer": {
     "connect": "Conecta",
     "getInTouch": "Contacto",
     "contact": "Contáctame",
-    "cv": "Ver mi CV"
+    "cv": "Ver mi CV",
+    "pitch": "Abierto a proyectos y conversaciones interesantes. Saluda.",
+    "rights": "Todos los derechos reservados."
   }
 }

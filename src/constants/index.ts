@@ -51,6 +51,8 @@ import homelabIcon from '../assets/homelab-icon.svg';
 import chesskernelIcon from '../assets/chesskernel-icon.svg';
 import pixelhubIcon from '../assets/pixelhub-icon.svg';
 import mixtapeIcon from '../assets/mixtape-icon.svg';
+import capoabertoIcon from '../assets/capoaberto-icon.svg';
+import gabaritoIcon from '../assets/gabarito-icon.svg';
 import type { TechnologyCardProps, ProjectCardProps } from '../types';
 
 export const PROFILE_PICTURE_URL = avatar;
@@ -125,6 +127,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
       'Traefik',
     ],
     thumbnail: homelabIcon,
+    color: '#ff4d00',
   },
   {
     id: 'chesskernel',
@@ -140,6 +143,25 @@ export const PROJECTS: Array<ProjectCardProps> = [
       'Stockfish',
     ],
     thumbnail: chesskernelIcon,
+    color: '#a8cc5c',
+  },
+  {
+    id: 'capoaberto',
+    name: 'Capô Aberto',
+    deployedAppUrl: 'https://capoaberto.com.br',
+    privateRepo: true,
+    technologiesUsed: ['Next.js', 'Pix', 'REST API', 'Kubernetes'],
+    thumbnail: capoabertoIcon,
+    color: '#1558c0',
+  },
+  {
+    id: 'gabarito',
+    name: 'Gabarito',
+    githubRepoUrl: 'https://github.com/mateuseap/gabarito',
+    deployedAppUrl: 'https://gabarito.lab.mateuseap.com',
+    technologiesUsed: ['Vite', 'JavaScript', 'nginx', 'k3s'],
+    thumbnail: gabaritoIcon,
+    color: '#a8e05f',
   },
   {
     id: 'pixelhub',
@@ -148,6 +170,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://pixelhub.lab.mateuseap.com',
     technologiesUsed: ['Phaser', 'Colyseus', 'LiveKit'],
     thumbnail: pixelhubIcon,
+    color: '#e8a04c',
   },
   {
     id: 'mixtape',
@@ -156,22 +179,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://mixtape.lab.mateuseap.com',
     technologiesUsed: ['Node.js', 'Express', 'Three.js', 'SQLite'],
     thumbnail: mixtapeIcon,
-  },
-  {
-    id: 'oncase',
-    name: 'Oncase Full Stack Challenge',
-    githubRepoUrl: 'https://github.com/mateuseap/oncase-challenge/',
-    technologiesUsed: [
-      'TypeScript',
-      'React',
-      'NestJS',
-      'PostgreSQL',
-      'TypeORM',
-      'Docker',
-      'Jest',
-    ],
-    thumbnail:
-      'https://raw.githubusercontent.com/mateuseap/Oncase-Challenge/main/front-end/public/logo-icon.png',
+    color: '#35d0a5',
   },
   {
     id: 'domino',
@@ -180,14 +188,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://domino-lovat.vercel.app/',
     technologiesUsed: ['React', 'Python', 'Flask', 'Flask-SocketIO'],
     thumbnail: 'https://i.imgur.com/wEZh4Qf.png',
-  },
-  {
-    id: 'festalab',
-    name: 'FestaLab Challenge',
-    githubRepoUrl: 'https://github.com/mateuseap/festalab-challenge',
-    technologiesUsed: ['Ruby on Rails', 'PostgreSQL', 'TailwindCSS', 'Docker'],
-    thumbnail:
-      'https://raw.githubusercontent.com/mateuseap/festalab-challenge/main/public/favicon.ico',
+    color: '#ef4444',
   },
   {
     id: 'palavrinha',
@@ -197,15 +198,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     technologiesUsed: ['JavaScript', 'React'],
     thumbnail:
       'https://raw.githubusercontent.com/mateuseap/palavrinha/main/public/favicon.png',
-  },
-  {
-    id: '2048',
-    name: '2048',
-    githubRepoUrl: 'https://github.com/mateuseap/2048/',
-    deployedAppUrl: 'https://www.mateuseap.com/2048/',
-    technologiesUsed: ['JavaScript'],
-    thumbnail:
-      'https://raw.githubusercontent.com/mateuseap/2048/28222bcbf6ca60b7ac9ba8536b79ad211439210e/logo.svg',
+    color: '#538d4e',
   },
   {
     id: 'frogNinja',
@@ -213,13 +206,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://simmer.io/@Meap018/frog-ninja',
     technologiesUsed: ['C#', 'Unity Engine'],
     thumbnail: 'https://i.imgur.com/4tqICzf.png',
-  },
-  {
-    id: 'chess',
-    name: 'Chess',
-    githubRepoUrl: 'https://github.com/mateuseap/chess/',
-    technologiesUsed: ['Python', 'Pygame'],
-    thumbnail: 'https://i.imgur.com/dzr9Dlo.png',
+    color: '#22c55e',
   },
 ];
 
