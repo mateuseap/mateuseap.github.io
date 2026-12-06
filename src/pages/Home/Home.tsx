@@ -16,6 +16,7 @@ import Header from '../../components/Header/Header';
 import ProjectCard from '../../components/ProjectCard/ProjectCard';
 import TechnologyCard from '../../components/TechnologyCard/TechnologyCard';
 import Footer from '../../components/Footer/Footer';
+import Particles from '../../components/Particles/Particles';
 import { CvProvider, useCv } from '../../components/CvDialog/CvDialog';
 
 const GITHUB_URL = 'https://github.com/mateuseap';
@@ -49,6 +50,7 @@ function Home() {
         {t('nav.skip')}
       </a>
       <div className='page-lights' aria-hidden='true' />
+      <Particles />
       <Header />
 
       <main id='main'>
