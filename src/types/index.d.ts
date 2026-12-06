@@ -12,6 +12,8 @@ export interface ProjectCardProps {
   color?: string;
   /** The source code exists but is not public, so no repo link is shown. */
   privateRepo?: boolean;
+  /** Hiring-process take-home challenge, labelled as such on the card. */
+  challenge?: boolean;
 }
 
 export interface TechnologyCardProps {

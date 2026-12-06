@@ -32,6 +32,7 @@
     "code": "Code",
     "seeMore": "See more of my projects at",
     "items": {
+      "2048": "My rendition of the classic single-player sliding tile puzzle game.",
       "homelab": "Self-hosted GitOps platform running k3s on a single VPS, with declarative ArgoCD deployments and end-to-end observability.",
       "chesskernel": "Real-time multiplayer chess platform with live games, matchmaking and Stockfish-powered analysis.",
       "capoaberto": "Vehicle history lookup by license plate: restrictions, liens, theft and auction records, debts and fines in a clear report with source and date. A production SaaS with Pix payments, separate web and API services, and a staging environment.",
@@ -40,12 +41,16 @@
       "mixtape": "An open, no-login library of interactive 3D sound equipment: an MP3 click-wheel player and a CD player, built with Three.js and a Node.js/Express backend.",
       "domino": "A real-time multiplayer Domino game for two players, built with React and Flask-SocketIO.",
       "palavrinha": "A word-guessing game inspired by Wordle, designed for Portuguese speakers.",
-      "frogNinja": "An engaging 2D platformer featuring a frog, packed with jumps, obstacles and surprises."
+      "frogNinja": "An engaging 2D platformer featuring a frog, packed with jumps, obstacles and surprises.",
+      "oncase": "A web application for managing user data and presenting it through an interactive dashboard.",
+      "festalab": "A user management dashboard with registration, editing, deletion, listing, pagination and search.",
+      "chess": "The classic chess game, built from scratch in Python."
     },
     "eyebrow": "Selected work",
     "visit": "Visit",
     "stack": "Technologies",
-    "private": "Private repository"
+    "private": "Private repository",
+    "challenge": "Technical challenge"
   },
   "footer": {
     "connect": "Connect",
@@ -54,5 +59,14 @@
     "cv": "View my CV",
     "pitch": "Open to interesting projects and conversations. Say hello.",
     "rights": "All rights reserved."
+  },
+  "cv": {
+    "title": "Curriculum vitae",
+    "openDrive": "Open in Google Drive",
+    "download": "Download",
+    "close": "Close CV viewer",
+    "loading": "Loading CV...",
+    "iframeTitle": "Mateus Elias CV (PDF preview)",
+    "fallback": "If the preview does not load, use Open in Google Drive or Download."
   }
 }

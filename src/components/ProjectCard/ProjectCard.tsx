@@ -15,6 +15,7 @@ function ProjectCard({
   thumbnail,
   color = FALLBACK_COLOR,
   privateRepo = false,
+  challenge = false,
 }: ProjectCardProps) {
   const { t } = useTranslation();
   const hasActions = Boolean(deployedAppUrl || githubRepoUrl || privateRepo);
@@ -35,7 +36,12 @@ function ProjectCard({
         )}
         <div>
           <h3>{name}</h3>
-          {deployedAppUrl && <span className='status'>{t('projects.live')}</span>}
+          {deployedAppUrl && (
+            <span className='status'>{t('projects.live')}</span>
+          )}
+          {challenge && (
+            <span className='label'>{t('projects.challenge')}</span>
+          )}
         </div>
       </div>
 

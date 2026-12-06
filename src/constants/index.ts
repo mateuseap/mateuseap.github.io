@@ -62,6 +62,12 @@ export const BLOG_URL = 'https://blog.mateuseap.com';
 export const CV_URL =
   'https://drive.google.com/file/d/1O1jegVA_yXVj4QBg2jkAnX64loNN9v0e/view?usp=sharing';
 
+export const CV_PREVIEW_URL =
+  'https://drive.google.com/file/d/1O1jegVA_yXVj4QBg2jkAnX64loNN9v0e/preview';
+
+export const CV_DOWNLOAD_URL =
+  'https://drive.google.com/uc?export=download&id=1O1jegVA_yXVj4QBg2jkAnX64loNN9v0e';
+
 export const CONTACT_EMAIL = 'mateuseap@mateuseap.com';
 
 export const PROGRAMMING_LANGUAGES: Array<TechnologyCardProps> = [
@@ -201,12 +207,54 @@ export const PROJECTS: Array<ProjectCardProps> = [
     color: '#538d4e',
   },
   {
+    id: '2048',
+    name: '2048',
+    githubRepoUrl: 'https://github.com/mateuseap/2048/',
+    deployedAppUrl: 'https://www.mateuseap.com/2048/',
+    technologiesUsed: ['JavaScript'],
+    thumbnail:
+      'https://raw.githubusercontent.com/mateuseap/2048/28222bcbf6ca60b7ac9ba8536b79ad211439210e/logo.svg',
+  },
+  {
     id: 'frogNinja',
     name: 'Frog Ninja',
-    deployedAppUrl: 'https://simmer.io/@Meap018/frog-ninja',
+    deployedAppUrl: 'https://beta.simmer.io/@Meap018/frog-ninja',
     technologiesUsed: ['C#', 'Unity Engine'],
     thumbnail: 'https://i.imgur.com/4tqICzf.png',
     color: '#22c55e',
+  },
+  {
+    id: 'chess',
+    name: 'Chess',
+    githubRepoUrl: 'https://github.com/mateuseap/chess/',
+    technologiesUsed: ['Python', 'Pygame'],
+    thumbnail: 'https://i.imgur.com/dzr9Dlo.png',
+  },
+  {
+    id: 'oncase',
+    name: 'Oncase Full Stack Challenge',
+    githubRepoUrl: 'https://github.com/mateuseap/oncase-challenge/',
+    technologiesUsed: [
+      'TypeScript',
+      'React',
+      'NestJS',
+      'PostgreSQL',
+      'TypeORM',
+      'Docker',
+      'Jest',
+    ],
+    thumbnail:
+      'https://raw.githubusercontent.com/mateuseap/Oncase-Challenge/main/front-end/public/logo-icon.png',
+    challenge: true,
+  },
+  {
+    id: 'festalab',
+    name: 'FestaLab Challenge',
+    githubRepoUrl: 'https://github.com/mateuseap/festalab-challenge',
+    technologiesUsed: ['Ruby on Rails', 'PostgreSQL', 'TailwindCSS', 'Docker'],
+    thumbnail:
+      'https://raw.githubusercontent.com/mateuseap/festalab-challenge/main/public/favicon.ico',
+    challenge: true,
   },
 ];
 
