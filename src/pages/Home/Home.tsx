@@ -1,11 +1,9 @@
 import { useTranslation } from 'react-i18next';
 import { FiArrowDown, FiFileText, FiMail, FiMapPin } from 'react-icons/fi';
-import { AiFillGithub as GitHubIcon } from 'react-icons/ai';
 import { LuGraduationCap } from 'react-icons/lu';
 import {
   BLOG_URL,
   CONTACT_EMAIL,
-  CV_URL,
   FRAMEWORKS_AND_TECHNOLOGIES,
   PLATFORM_AND_DEVOPS,
   PROFILE_PICTURE_URL,
@@ -18,6 +16,7 @@ import Header from '../../components/Header/Header';
 import ProjectCard from '../../components/ProjectCard/ProjectCard';
 import TechnologyCard from '../../components/TechnologyCard/TechnologyCard';
 import Footer from '../../components/Footer/Footer';
+import { CvProvider, useCv } from '../../components/CvDialog/CvDialog';
 
 const GITHUB_URL = 'https://github.com/mateuseap';
 
@@ -29,7 +28,7 @@ function SkillGroup({
   items: Array<TechnologyCardProps>;
 }) {
   return (
-    <div className='skill-group'>
+    <div className='skill-group card'>
       <h3>{title}</h3>
       <ul className='skill-list'>
         {items.map(tech => (
@@ -42,6 +41,7 @@ function SkillGroup({
 
 function Home() {
   const { t } = useTranslation();
+  const { openCv } = useCv();
 
   return (
     <>
@@ -80,14 +80,13 @@ function Home() {
               </span>
             </div>
             <div className='hero-actions'>
-              <a
-                href={GITHUB_URL}
-                className='btn btn-acc'
-                target='_blank'
-                rel='noopener noreferrer'
-              >
-                <GitHubIcon aria-hidden='true' />
-                GitHub
+              <button type='button' className='btn btn-acc' onClick={openCv}>
+                <FiFileText aria-hidden='true' />
+                {t('footer.cv')}
+              </button>
+              <a href={`mailto:${CONTACT_EMAIL}`} className='btn btn-glass'>
+                <FiMail aria-hidden='true' />
+                {t('footer.contact')}
               </a>
               <a
                 href={BLOG_URL}
@@ -96,24 +95,6 @@ function Home() {
                 rel='noopener noreferrer'
               >
                 Blog
-              </a>
-              <a
-                href={CV_URL}
-                className='btn btn-glass'
-                target='_blank'
-                rel='noopener noreferrer'
-              >
-                <FiFileText aria-hidden='true' />
-                {t('footer.cv')}
-              </a>
-              <a
-                href={`mailto:${CONTACT_EMAIL}`}
-                className='btn btn-glass'
-                target='_blank'
-                rel='noopener noreferrer'
-              >
-                <FiMail aria-hidden='true' />
-                {t('footer.contact')}
               </a>
             </div>
             <ul
@@ -138,17 +119,46 @@ function Home() {
             </ul>
           </div>
           <a
-            href='#projects'
+            href='#skills'
             className='icon-btn'
-            aria-label={t('nav.projects')}
+            aria-label={t('nav.skills')}
             style={{ marginTop: 40 }}
           >
             <FiArrowDown aria-hidden='true' />
           </a>
-          <div className='hero-halo' aria-hidden='true' />
+          <div className='hero-glow' aria-hidden='true' />
         </section>
 
-        <section id='projects' className='section' aria-labelledby='projects-title'>
+        <section id='skills' className='section' aria-labelledby='skills-title'>
+          <div className='page'>
+            <div className='section-head'>
+              <p className='eyebrow'>{t('skills.eyebrow')}</p>
+              <h2 id='skills-title' className='h2'>
+                {t('skills.title')}
+              </h2>
+            </div>
+            <div className='skill-groups'>
+              <SkillGroup
+                title={t('skills.languages')}
+                items={PROGRAMMING_LANGUAGES}
+              />
+              <SkillGroup
+                title={t('skills.frameworks')}
+                items={FRAMEWORKS_AND_TECHNOLOGIES}
+              />
+              <SkillGroup
+                title={t('skills.platform')}
+                items={PLATFORM_AND_DEVOPS}
+              />
+            </div>
+          </div>
+        </section>
+
+        <section
+          id='projects'
+          className='section'
+          aria-labelledby='projects-title'
+        >
           <div className='page'>
             <div className='section-head'>
               <p className='eyebrow'>{t('projects.eyebrow')}</p>
@@ -191,31 +201,6 @@ function Home() {
             </p>
           </div>
         </section>
-
-        <section id='skills' className='section' aria-labelledby='skills-title'>
-          <div className='page'>
-            <div className='section-head'>
-              <p className='eyebrow'>{t('skills.eyebrow')}</p>
-              <h2 id='skills-title' className='h2'>
-                {t('skills.title')}
-              </h2>
-            </div>
-            <div className='skill-groups'>
-              <SkillGroup
-                title={t('skills.languages')}
-                items={PROGRAMMING_LANGUAGES}
-              />
-              <SkillGroup
-                title={t('skills.frameworks')}
-                items={FRAMEWORKS_AND_TECHNOLOGIES}
-              />
-              <SkillGroup
-                title={t('skills.platform')}
-                items={PLATFORM_AND_DEVOPS}
-              />
-            </div>
-          </div>
-        </section>
       </main>
 
       <Footer />
@@ -223,4 +208,12 @@ function Home() {
   );
 }
 
-export default Home;
+function HomePage() {
+  return (
+    <CvProvider>
+      <Home />
+    </CvProvider>
+  );
+}
+
+export default HomePage;
