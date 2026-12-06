@@ -53,9 +53,12 @@ import pixelhubIcon from '../assets/pixelhub-icon.svg';
 import mixtapeIcon from '../assets/mixtape-icon.svg';
 import capoabertoIcon from '../assets/capoaberto-icon.svg';
 import gabaritoIcon from '../assets/gabarito-icon.svg';
+import haloraIcon from '../assets/halora-icon.svg';
 import type { TechnologyCardProps, ProjectCardProps } from '../types';
 
 export const PROFILE_PICTURE_URL = avatar;
+
+export const HALORA_URL = 'https://designsystem.lab.mateuseap.com';
 
 export const BLOG_URL = 'https://blog.mateuseap.com';
 
@@ -134,6 +137,15 @@ export const PROJECTS: Array<ProjectCardProps> = [
     ],
     thumbnail: homelabIcon,
     color: '#ff4d00',
+  },
+  {
+    id: 'halora',
+    name: 'Halora',
+    githubRepoUrl: 'https://github.com/originlabsbr/halora',
+    deployedAppUrl: 'https://designsystem.lab.mateuseap.com',
+    technologiesUsed: ['CSS', 'JavaScript', 'Design tokens', 'Accessibility'],
+    thumbnail: haloraIcon,
+    color: '#ff8c42',
   },
   {
     id: 'chesskernel',

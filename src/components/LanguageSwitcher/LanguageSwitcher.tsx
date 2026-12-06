@@ -20,12 +20,13 @@ function LanguageSwitcher() {
     <div
       role='group'
       aria-label={t('header.changeLanguage')}
-      className='lang-switch'
+      className='ha-segmented'
     >
       {SUPPORTED_LANGUAGES.map(lang => (
         <button
           key={lang.code}
           type='button'
+          className='ha-segmented__item'
           onClick={() => changeLanguage(lang.code)}
           aria-pressed={lang.code === activeCode}
           aria-label={`${lang.short} ${lang.label}`}
