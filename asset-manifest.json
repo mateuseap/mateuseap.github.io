@@ -1,18 +1,20 @@
 {
   "files": {
-    "main.css": "/static/css/main.44ee299c.css",
-    "main.js": "/static/js/main.b0475e89.js",
+    "main.css": "/static/css/main.5cc8b945.css",
+    "main.js": "/static/js/main.da7ac08e.js",
     "static/media/avatar.jpg": "/static/media/avatar.e97098cb1818219233d5.jpg",
     "index.html": "/index.html",
+    "static/media/capoaberto-icon.svg": "/static/media/capoaberto-icon.1b0bdc4e170fad374555663a849bb76f.svg",
     "static/media/chesskernel-icon.svg": "/static/media/chesskernel-icon.8ed143a8191d2ba8e201727a7eda2f6a.svg",
-    "static/media/homelab-icon.svg": "/static/media/homelab-icon.336e9fd2864f167bb9ee3eed250d1c0b.svg",
+    "static/media/homelab-icon.svg": "/static/media/homelab-icon.a584f6e0869364eb71e7b2ff899e1f6b.svg",
     "static/media/mixtape-icon.svg": "/static/media/mixtape-icon.5defee2adc459910285d9fcd2d42ebc3.svg",
     "static/media/pixelhub-icon.svg": "/static/media/pixelhub-icon.db1848a530b03426d81ac55879892b08.svg",
-    "main.44ee299c.css.map": "/static/css/main.44ee299c.css.map",
-    "main.b0475e89.js.map": "/static/js/main.b0475e89.js.map"
+    "static/media/gabarito-icon.svg": "/static/media/gabarito-icon.27faa5cdea55bc6628c15c1f6f50f25e.svg",
+    "main.5cc8b945.css.map": "/static/css/main.5cc8b945.css.map",
+    "main.da7ac08e.js.map": "/static/js/main.da7ac08e.js.map"
   },
   "entrypoints": [
-    "static/css/main.44ee299c.css",
-    "static/js/main.b0475e89.js"
+    "static/css/main.5cc8b945.css",
+    "static/js/main.da7ac08e.js"
   ]
 }

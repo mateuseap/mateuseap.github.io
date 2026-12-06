@@ -1,0 +1,13 @@
+{
+  "short_name": "mateuseap",
+  "name": "Mateus Elias | Software Engineer",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "logo-icon.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "logo-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a"
+}
