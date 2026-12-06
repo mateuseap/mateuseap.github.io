@@ -529,6 +529,19 @@
     align-items: center;
     gap: 8px;
   }
+
+  /* Phones: each unit is a centered, balanced line with the icon inline before the first word. */
+  .hero-meta span {
+    display: block;
+    max-width: 30ch;
+    text-align: center;
+  }
+
+  .hero-meta svg {
+    display: inline-block;
+    margin: 0 6px 0 0;
+    vertical-align: -0.15em;
+  }
 }
 
 .hero-actions {
