@@ -27,8 +27,8 @@ function Header() {
         </a>
 
         <nav aria-label={t('nav.label')} className='nav-links'>
-          <a href='#projects'>{t('nav.projects')}</a>
           <a href='#skills'>{t('nav.skills')}</a>
+          <a href='#projects'>{t('nav.projects')}</a>
           <a href='#contact'>{t('nav.contact')}</a>
           <a href={BLOG_URL} target='_blank' rel='noopener noreferrer'>
             {t('header.blog')}

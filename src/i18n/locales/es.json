@@ -32,6 +32,7 @@
     "code": "Código",
     "seeMore": "Ve más de mis proyectos en",
     "items": {
+      "2048": "Mi versión del clásico juego de rompecabezas de deslizar fichas para un jugador.",
       "homelab": "Plataforma GitOps autoalojada que ejecuta k3s en un único VPS, con despliegues declarativos mediante ArgoCD y observabilidad completa.",
       "chesskernel": "Plataforma de ajedrez multijugador en tiempo real con partidas en vivo, emparejamiento y análisis con Stockfish.",
       "capoaberto": "Consulta del historial de un vehículo por placa: restricciones, gravámenes, robo y hurto, subastas, deudas y multas en un informe claro, con fuente y fecha. Un SaaS en producción con pagos por Pix, servicios web y API separados, y un entorno de staging.",
@@ -40,12 +41,16 @@
       "mixtape": "Una biblioteca abierta y sin inicio de sesión de equipos de sonido 3D interactivos: un reproductor MP3 de rueda de clics y un reproductor de CD, construida con Three.js y un backend en Node.js/Express.",
       "domino": "Un juego de Dominó multijugador en tiempo real para dos jugadores, hecho con React y Flask-SocketIO.",
       "palavrinha": "Un juego de adivinar palabras inspirado en Wordle, diseñado para hablantes de portugués.",
-      "frogNinja": "Un atractivo juego de plataformas 2D protagonizado por una rana, lleno de saltos, obstáculos y sorpresas."
+      "frogNinja": "Un atractivo juego de plataformas 2D protagonizado por una rana, lleno de saltos, obstáculos y sorpresas.",
+      "oncase": "Una aplicación web para gestionar datos de usuarios y presentarlos en un panel interactivo.",
+      "festalab": "Un panel de gestión de usuarios con registro, edición, eliminación, listado, paginación y búsqueda.",
+      "chess": "El clásico juego de ajedrez, construido desde cero en Python."
     },
     "eyebrow": "Trabajo seleccionado",
     "visit": "Visitar",
     "stack": "Tecnologías",
-    "private": "Repositorio privado"
+    "private": "Repositorio privado",
+    "challenge": "Desafío técnico"
   },
   "footer": {
     "connect": "Conecta",
@@ -54,5 +59,14 @@
     "cv": "Ver mi CV",
     "pitch": "Abierto a proyectos y conversaciones interesantes. Saluda.",
     "rights": "Todos los derechos reservados."
+  },
+  "cv": {
+    "title": "Currículum vitae",
+    "openDrive": "Abrir en Google Drive",
+    "download": "Descargar",
+    "close": "Cerrar visor del CV",
+    "loading": "Cargando CV...",
+    "iframeTitle": "CV de Mateus Elias (vista previa en PDF)",
+    "fallback": "Si la vista previa no carga, usa Abrir en Google Drive o Descargar."
   }
 }
