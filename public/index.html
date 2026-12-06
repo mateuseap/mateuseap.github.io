@@ -4,16 +4,23 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Set the theme before first paint to avoid a flash of the wrong theme. -->
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Set the theme before first paint: stored choice, then system, then light. -->
     <script>
       (function () {
+        var root = document.documentElement;
         try {
-          // Light is the hard default; only a stored choice can switch to dark.
           var stored = localStorage.getItem('theme');
-          var theme = stored === 'dark' ? 'dark' : 'light';
-          document.documentElement.setAttribute('data-theme', theme);
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          root.setAttribute('data-theme', theme);
         } catch (e) {
-          document.documentElement.setAttribute('data-theme', 'light');
+          root.setAttribute('data-theme', 'light');
         }
       })();
     </script>
@@ -28,18 +35,19 @@
 
     <meta
       name="theme-color"
-      content="#f4f7f6"
+      content="#fafaf9"
       media="(prefers-color-scheme: light)"
     />
     <meta
       name="theme-color"
-      content="#101715"
+      content="#0a0a0a"
       media="(prefers-color-scheme: dark)"
     />
 
     <link rel="icon" type="image/svg+xml" href="%PUBLIC_URL%/favicon.svg" />
     <link rel="icon" type="image/png" href="%PUBLIC_URL%/logo-icon.png" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo-icon.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -53,6 +61,8 @@
       content="Software engineer building web platforms and self-hosted GitOps infrastructure with TypeScript, React, NestJS, Kubernetes and ArgoCD."
     />
     <meta property="og:url" content="https://www.mateuseap.com/" />
+    <meta property="og:image:alt" content="Portrait of Mateus Elias" />
+    <meta property="og:locale" content="en_US" />
     <meta
       property="og:image"
       content="https://avatars.githubusercontent.com/u/52019009?v=4"
@@ -60,6 +70,7 @@
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image:alt" content="Portrait of Mateus Elias" />
     <meta
       name="twitter:title"
       content="Mateus Elias | Software Engineer"
@@ -77,7 +88,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
     />
 
     <script type="application/ld+json">
@@ -99,7 +110,7 @@
     </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>You need to enable JavaScript to view this site.</noscript>
     <div id="root"></div>
   </body>
 </html>
