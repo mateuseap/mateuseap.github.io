@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { FiFileText, FiMail } from 'react-icons/fi';
-import { BLOG_URL, CONTACT_EMAIL, CV_URL, SOCIAL_MEDIAS } from '../../constants';
+import { BLOG_URL, CONTACT_EMAIL, SOCIAL_MEDIAS } from '../../constants';
+import { useCv } from '../CvDialog/CvDialog';
 import Logo from '../Logo/Logo';
 
 const PHONE_LABEL = '+55 (81) 98438-8381';
@@ -8,6 +9,7 @@ const PHONE_HREF = 'tel:+5581984388381';
 
 function Footer() {
   const { t } = useTranslation();
+  const { openCv } = useCv();
 
   return (
     <footer id='contact' className='footer'>
@@ -16,12 +18,7 @@ function Footer() {
           <div className='footer-cta'>
             <Logo size={40} />
             <p className='lede'>{t('footer.pitch')}</p>
-            <a
-              href={`mailto:${CONTACT_EMAIL}`}
-              className='btn btn-acc'
-              target='_blank'
-              rel='noopener noreferrer'
-            >
+            <a href={`mailto:${CONTACT_EMAIL}`} className='btn btn-acc'>
               <FiMail aria-hidden='true' />
               {t('footer.contact')}
             </a>
@@ -55,14 +52,10 @@ function Footer() {
                 <a href={PHONE_HREF}>{PHONE_LABEL}</a>
               </li>
               <li>
-                <a href={CV_URL} target='_blank' rel='noopener noreferrer'>
-                  <FiFileText
-                    aria-hidden='true'
-                    size={16}
-                    style={{ marginRight: 8 }}
-                  />
+                <button type='button' className='link-btn' onClick={openCv}>
+                  <FiFileText aria-hidden='true' size={16} />
                   {t('footer.cv')}
-                </a>
+                </button>
               </li>
             </ul>
           </div>
