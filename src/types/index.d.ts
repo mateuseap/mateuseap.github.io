@@ -8,9 +8,7 @@ export interface ProjectCardProps {
   deployedAppUrl?: string;
   technologiesUsed: Array<string>;
   thumbnail?: string;
-  /** The thumbnail is already a full-bleed rounded tile; render it without padding or surface. */
-  thumbnailTile?: boolean;
-  /** Optional frame background for logos that need contrast (any CSS color). */
+  /** Rounded tile behind logos that disappear on a theme (any CSS color). */
   thumbnailBg?: string;
   /** Per-project color: drives the corner wash and the badge glow. */
   color?: string;

@@ -71,10 +71,13 @@ function Home() {
             </h1>
             <p className='ha-eyebrow ha-eyebrow--plain'>{t('hero.role')}</p>
             <p className='ha-lede'>{t('hero.bio')}</p>
-            <ul className='ha-meta hero-meta'>
+            <ul className='ha-meta ha-meta--nowrap hero-meta'>
               <li className='ha-meta__item'>
                 <LuGraduationCap aria-hidden='true' />
-                {t('hero.education')}
+                <span className='ha-meta__long'>{t('hero.education')}</span>
+                <span className='ha-meta__short'>
+                  {t('hero.educationShort')}
+                </span>
               </li>
               <li className='ha-meta__item'>
                 <FiMapPin aria-hidden='true' />

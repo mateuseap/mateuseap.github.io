@@ -139,7 +139,6 @@ export const PROJECTS: Array<ProjectCardProps> = [
       'Traefik',
     ],
     thumbnail: homelabIcon,
-    thumbnailTile: true,
     color: '#ff4d00',
   },
   {
@@ -149,7 +148,6 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://designsystem.lab.mateuseap.com',
     technologiesUsed: ['CSS', 'JavaScript', 'Design tokens', 'Accessibility'],
     thumbnail: haloraIcon,
-    thumbnailTile: true,
     color: '#ff8c42',
   },
   {
@@ -166,7 +164,6 @@ export const PROJECTS: Array<ProjectCardProps> = [
       'Stockfish',
     ],
     thumbnail: chesskernelIcon,
-    thumbnailTile: true,
     color: '#a8cc5c',
   },
   {
@@ -176,7 +173,6 @@ export const PROJECTS: Array<ProjectCardProps> = [
     privateRepo: true,
     technologiesUsed: ['Next.js', 'Pix', 'REST API', 'Kubernetes'],
     thumbnail: capoabertoIcon,
-    thumbnailTile: true,
     color: '#1558c0',
   },
   {
@@ -186,7 +182,6 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://gabarito.lab.mateuseap.com',
     technologiesUsed: ['Vite', 'JavaScript', 'nginx', 'k3s'],
     thumbnail: gabaritoIcon,
-    thumbnailTile: true,
     color: '#a8e05f',
   },
   {
@@ -196,7 +191,6 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://pixelhub.lab.mateuseap.com',
     technologiesUsed: ['Phaser', 'Colyseus', 'LiveKit'],
     thumbnail: pixelhubIcon,
-    thumbnailTile: true,
     color: '#e8a04c',
   },
   {
@@ -206,8 +200,6 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://mixtape.lab.mateuseap.com',
     technologiesUsed: ['Node.js', 'Express', 'Three.js', 'SQLite'],
     thumbnail: mixtapeIcon,
-    // The icon is a near-black tile; on its own it blends into the dark card.
-    thumbnailBg: '#35d0a5',
     color: '#35d0a5',
   },
   {

@@ -24,16 +24,9 @@
   filter: none;
 }
 
-@media (min-width: 421px) {
-  .ha-header__actions {
-    gap: 8px;
-  }
-}
-
 /* ---------- hero ---------- */
 .hero {
   position: relative;
-  overflow-x: clip;
   isolation: isolate;
   min-height: 100svh;
   display: flex;
@@ -84,16 +77,6 @@
   margin-top: 40px;
 }
 
-/* The halo sits on the bottom edge of the hero instead of its center. */
-.hero .ha-glow {
-  --ha-glow-w: 1000px;
-  --ha-glow-h: 520px;
-  top: auto;
-  bottom: 0;
-  min-height: 360px;
-  translate: -50% 50%;
-}
-
 .hero-rise > * {
   animation: rise 0.8s var(--ha-ease) both;
 }
@@ -142,15 +125,22 @@
 }
 
 /* ---------- project cards ---------- */
-/* Logo frame: Halora's `.ha-media`, sized for the card header. */
+/* Logos use Halora's `.ha-media--bare` (natural shape, no plate). */
 .project-media {
-  --ha-media-size: 48px;
-  --ha-media-pad: 8px;
+  --ha-media-size: 44px;
 }
 
-/* Thumbnails that are already rounded tiles fill the frame. */
-.project-media--tile {
-  --ha-media-pad: 0;
+/* Only logos that vanish on a theme get a small rounded tile (thumbnailBg). */
+.project-media.project-media--tile {
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--tile-bg);
+}
+
+@media (max-width: 480px) {
+  .project-media {
+    --ha-media-size: 40px;
+  }
 }
 
 /* Skill chip monogram, same box as the 16px brand icons. */
