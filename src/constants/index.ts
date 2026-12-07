@@ -23,6 +23,8 @@ import {
   SiAmazondynamodb as DynamoDBIcon,
   SiCredly as CredlyIcon,
   SiLeetcode as LeetCodeIcon,
+  SiC as CIcon,
+  SiCplusplus as CppIcon,
 } from 'react-icons/si';
 import {
   TbBrandTypescript as TypeScriptIcon,
@@ -54,6 +56,7 @@ import mixtapeIcon from '../assets/mixtape-icon.svg';
 import capoabertoIcon from '../assets/capoaberto-icon.svg';
 import gabaritoIcon from '../assets/gabarito-icon.svg';
 import haloraIcon from '../assets/halora-icon.svg';
+import festalabIcon from '../assets/festalab-icon.png';
 import type { TechnologyCardProps, ProjectCardProps } from '../types';
 
 export const PROFILE_PICTURE_URL = avatar;
@@ -79,8 +82,8 @@ export const PROGRAMMING_LANGUAGES: Array<TechnologyCardProps> = [
   { name: 'JavaScript', Icon: JavascriptIcon },
   { name: 'Java', Icon: JavaIcon },
   { name: 'Ruby', Icon: RubyIcon },
-  { name: 'C' },
-  { name: 'C++' },
+  { name: 'C', Icon: CIcon },
+  { name: 'C++', Icon: CppIcon },
   { name: 'Haskell', Icon: HaskellIcon },
 ];
 
@@ -93,12 +96,12 @@ export const FRAMEWORKS_AND_TECHNOLOGIES: Array<TechnologyCardProps> = [
   { name: 'NestJS', Icon: NestJSIcon },
   { name: 'Spring Boot', Icon: SpringBootIcon },
   { name: 'Ruby on Rails', Icon: RubyOnRailsIcon },
-  { name: 'TypeORM' },
+  { name: 'TypeORM', monogram: 'T' },
   { name: 'Node.js', Icon: NodeIcon },
   { name: 'PostgreSQL', Icon: PostgreSQLIcon },
   { name: 'DynamoDB', Icon: DynamoDBIcon },
   { name: 'Redis', Icon: RedisIcon },
-  { name: 'Keycloak' },
+  { name: 'Keycloak', monogram: 'K' },
   { name: 'Jest', Icon: JestIcon },
   { name: 'HTML5', Icon: Html5Icon },
   { name: 'CSS3', Icon: Css3Icon },
@@ -136,6 +139,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
       'Traefik',
     ],
     thumbnail: homelabIcon,
+    thumbnailTile: true,
     color: '#ff4d00',
   },
   {
@@ -145,6 +149,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://designsystem.lab.mateuseap.com',
     technologiesUsed: ['CSS', 'JavaScript', 'Design tokens', 'Accessibility'],
     thumbnail: haloraIcon,
+    thumbnailTile: true,
     color: '#ff8c42',
   },
   {
@@ -161,6 +166,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
       'Stockfish',
     ],
     thumbnail: chesskernelIcon,
+    thumbnailTile: true,
     color: '#a8cc5c',
   },
   {
@@ -170,6 +176,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     privateRepo: true,
     technologiesUsed: ['Next.js', 'Pix', 'REST API', 'Kubernetes'],
     thumbnail: capoabertoIcon,
+    thumbnailTile: true,
     color: '#1558c0',
   },
   {
@@ -179,6 +186,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://gabarito.lab.mateuseap.com',
     technologiesUsed: ['Vite', 'JavaScript', 'nginx', 'k3s'],
     thumbnail: gabaritoIcon,
+    thumbnailTile: true,
     color: '#a8e05f',
   },
   {
@@ -188,6 +196,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://pixelhub.lab.mateuseap.com',
     technologiesUsed: ['Phaser', 'Colyseus', 'LiveKit'],
     thumbnail: pixelhubIcon,
+    thumbnailTile: true,
     color: '#e8a04c',
   },
   {
@@ -197,6 +206,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://mixtape.lab.mateuseap.com',
     technologiesUsed: ['Node.js', 'Express', 'Three.js', 'SQLite'],
     thumbnail: mixtapeIcon,
+    thumbnailTile: true,
     color: '#35d0a5',
   },
   {
@@ -264,8 +274,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
     name: 'FestaLab Challenge',
     githubRepoUrl: 'https://github.com/mateuseap/festalab-challenge',
     technologiesUsed: ['Ruby on Rails', 'PostgreSQL', 'TailwindCSS', 'Docker'],
-    thumbnail:
-      'https://raw.githubusercontent.com/mateuseap/festalab-challenge/main/public/favicon.ico',
+    thumbnail: festalabIcon,
     challenge: true,
   },
 ];
