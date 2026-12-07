@@ -74,7 +74,10 @@ function Home() {
             <ul className='ha-meta hero-meta'>
               <li className='ha-meta__item'>
                 <LuGraduationCap aria-hidden='true' />
-                {t('hero.education')}
+                <span className='meta-full'>{t('hero.education')}</span>
+                <span className='meta-short' aria-hidden='true'>
+                  {t('hero.educationShort')}
+                </span>
               </li>
               <li className='ha-meta__item'>
                 <FiMapPin aria-hidden='true' />
