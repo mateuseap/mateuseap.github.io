@@ -13,7 +13,6 @@ function ProjectCard({
   deployedAppUrl = undefined,
   technologiesUsed,
   thumbnail,
-  thumbnailTile = false,
   thumbnailBg = undefined,
   color = FALLBACK_COLOR,
   privateRepo = false,
@@ -30,20 +29,20 @@ function ProjectCard({
       <div className='ha-card__header'>
         {thumbnail && (
           <span
-            className={`ha-media project-media${
-              thumbnailTile ? ' ha-media--transparent project-media--tile' : ''
+            className={`project-media--bare${
+              thumbnailBg ? ' project-media--tile' : ''
             }`}
             style={
               thumbnailBg
-                ? ({ '--ha-media-bg': thumbnailBg } as CSSProperties)
+                ? ({ '--tile-bg': thumbnailBg } as CSSProperties)
                 : undefined
             }
           >
             <img
               src={thumbnail}
               alt=''
-              width='48'
-              height='48'
+              width='44'
+              height='44'
               loading='lazy'
               decoding='async'
             />

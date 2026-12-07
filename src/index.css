@@ -70,6 +70,44 @@
   margin-bottom: 32px;
 }
 
+/* One line per meta item, icon centered beside the text. */
+.hero-meta .ha-meta__item {
+  align-items: center;
+  white-space: nowrap;
+}
+
+.hero-meta .ha-meta__item > svg {
+  margin-top: 0;
+}
+
+/* Phones: the short label is shown, the full one stays available to screen readers. */
+.hero-meta .meta-short {
+  display: inline;
+}
+
+.hero-meta .meta-full {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .hero-meta .meta-short {
+    display: none;
+  }
+
+  .hero-meta .meta-full {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+}
+
 .hero-social {
   display: flex;
   flex-wrap: wrap;
@@ -142,15 +180,34 @@
 }
 
 /* ---------- project cards ---------- */
-/* Logo frame: Halora's `.ha-media`, sized for the card header. */
-.project-media {
-  --ha-media-size: 48px;
-  --ha-media-pad: 8px;
+/* Bare logo: the image in its natural shape, no plate, ring or padding.
+   Maps to Halora's upcoming `.ha-media--bare`; drop this block once it ships. */
+.project-media--bare {
+  display: inline-flex;
+  flex: none;
+  width: 44px;
+  height: 44px;
 }
 
-/* Thumbnails that are already rounded tiles fill the frame. */
-.project-media--tile {
-  --ha-media-pad: 0;
+.project-media--bare > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Only logos that vanish on a theme get a small rounded tile (thumbnailBg). */
+.project-media--bare.project-media--tile {
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--tile-bg);
+}
+
+@media (max-width: 480px) {
+  .project-media--bare {
+    width: 40px;
+    height: 40px;
+  }
 }
 
 /* Skill chip monogram, same box as the 16px brand icons. */
