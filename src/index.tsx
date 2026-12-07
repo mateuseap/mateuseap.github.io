@@ -8,6 +8,7 @@ import '@originlabsbr/halora/components/chip.css';
 import '@originlabsbr/halora/components/dialog.css';
 import '@originlabsbr/halora/components/header.css';
 import '@originlabsbr/halora/components/lights.css';
+import '@originlabsbr/halora/components/media.css';
 import '@originlabsbr/halora/components/toggles.css';
 import '@originlabsbr/halora/components/typography.css';
 import './index.css';

@@ -24,16 +24,9 @@
   filter: none;
 }
 
-@media (min-width: 421px) {
-  .ha-header__actions {
-    gap: 8px;
-  }
-}
-
 /* ---------- hero ---------- */
 .hero {
   position: relative;
-  overflow-x: clip;
   isolation: isolate;
   min-height: 100svh;
   display: flex;
@@ -70,44 +63,6 @@
   margin-bottom: 32px;
 }
 
-/* One line per meta item, icon centered beside the text. */
-.hero-meta .ha-meta__item {
-  align-items: center;
-  white-space: nowrap;
-}
-
-.hero-meta .ha-meta__item > svg {
-  margin-top: 0;
-}
-
-/* Phones: the short label is shown, the full one stays available to screen readers. */
-.hero-meta .meta-short {
-  display: inline;
-}
-
-.hero-meta .meta-full {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
-@media (min-width: 640px) {
-  .hero-meta .meta-short {
-    display: none;
-  }
-
-  .hero-meta .meta-full {
-    position: static;
-    width: auto;
-    height: auto;
-    overflow: visible;
-    clip-path: none;
-  }
-}
-
 .hero-social {
   display: flex;
   flex-wrap: wrap;
@@ -120,16 +75,6 @@
 
 .hero-more {
   margin-top: 40px;
-}
-
-/* The halo sits on the bottom edge of the hero instead of its center. */
-.hero .ha-glow {
-  --ha-glow-w: 1000px;
-  --ha-glow-h: 520px;
-  top: auto;
-  bottom: 0;
-  min-height: 360px;
-  translate: -50% 50%;
 }
 
 .hero-rise > * {
@@ -180,33 +125,21 @@
 }
 
 /* ---------- project cards ---------- */
-/* Bare logo: the image in its natural shape, no plate, ring or padding.
-   Maps to Halora's upcoming `.ha-media--bare`; drop this block once it ships. */
-.project-media--bare {
-  display: inline-flex;
-  flex: none;
-  width: 44px;
-  height: 44px;
-}
-
-.project-media--bare > img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
+/* Logos use Halora's `.ha-media--bare` (natural shape, no plate). */
+.project-media {
+  --ha-media-size: 44px;
 }
 
 /* Only logos that vanish on a theme get a small rounded tile (thumbnailBg). */
-.project-media--bare.project-media--tile {
+.project-media.project-media--tile {
   padding: 4px;
   border-radius: 12px;
   background: var(--tile-bg);
 }
 
 @media (max-width: 480px) {
-  .project-media--bare {
-    width: 40px;
-    height: 40px;
+  .project-media {
+    --ha-media-size: 40px;
   }
 }
 
