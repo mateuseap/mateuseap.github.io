@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.bd1acc47.css",
+    "main.css": "/static/css/main.d0215b58.css",
     "main.js": "/static/js/main.cffc66cc.js",
     "static/media/avatar.jpg": "/static/media/avatar.e97098cb1818219233d5.jpg",
     "index.html": "/index.html",
@@ -11,11 +11,11 @@
     "static/media/mixtape-icon.svg": "/static/media/mixtape-icon.5defee2adc459910285d9fcd2d42ebc3.svg",
     "static/media/pixelhub-icon.svg": "/static/media/pixelhub-icon.db1848a530b03426d81ac55879892b08.svg",
     "static/media/gabarito-icon.svg": "/static/media/gabarito-icon.27faa5cdea55bc6628c15c1f6f50f25e.svg",
-    "main.bd1acc47.css.map": "/static/css/main.bd1acc47.css.map",
+    "main.d0215b58.css.map": "/static/css/main.d0215b58.css.map",
     "main.cffc66cc.js.map": "/static/js/main.cffc66cc.js.map"
   },
   "entrypoints": [
-    "static/css/main.bd1acc47.css",
+    "static/css/main.d0215b58.css",
     "static/js/main.cffc66cc.js"
   ]
 }
