@@ -4,6 +4,7 @@
   "private": true,
   "homepage": "https://www.mateuseap.com",
   "dependencies": {
+    "@originlabsbr/halora": "https://github.com/originlabsbr/halora/releases/download/v0.1.0/originlabsbr-halora-0.1.0.tgz",
     "@testing-library/jest-dom": "^5.16.4",
     "@testing-library/react": "^13.3.0",
     "@testing-library/user-event": "^13.5.0",
@@ -54,5 +55,14 @@
     "postcss": "^8.4.21",
     "prettier": "^2.5.1",
     "tailwindcss": "^3.3.1"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^@originlabsbr/halora/(theme|dialog|header|particles)$": "<rootDir>/node_modules/@originlabsbr/halora/dist/js/$1.js"
+    },
+    "transformIgnorePatterns": [
+      "/node_modules/(?!@originlabsbr/halora/)",
+      "^.+\\.module\\.(css|sass|scss)$"
+    ]
   }
 }

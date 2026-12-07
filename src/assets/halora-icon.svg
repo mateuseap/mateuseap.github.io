@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Halora">
+  <defs>
+    <linearGradient id="ha-ring" x1="14" y1="12" x2="52" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb27a"/><stop offset="1" stop-color="#ff4d00"/></linearGradient>
+    <radialGradient id="ha-aura" cx="32" cy="32" r="30" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff4d00" stop-opacity=".34"/><stop offset=".7" stop-color="#ff4d00" stop-opacity=".08"/><stop offset="1" stop-color="#ff4d00" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ha-spark" cx="43.3" cy="43.3" r="9" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff3e6" stop-opacity=".95"/><stop offset=".45" stop-color="#ff8c42" stop-opacity=".45"/><stop offset="1" stop-color="#ff4d00" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0a0a0a"/>
+  <circle cx="32" cy="32" r="30" fill="url(#ha-aura)"/>
+  <circle cx="32" cy="32" r="16" fill="none" stroke="url(#ha-ring)" stroke-width="6" stroke-linecap="round" stroke-dasharray="82 18.5" transform="rotate(78 32 32)"/>
+  <circle cx="43.3" cy="43.3" r="9" fill="url(#ha-spark)"/>
+  <circle cx="43.3" cy="43.3" r="3.6" fill="#fff3e6"/>
+</svg>
