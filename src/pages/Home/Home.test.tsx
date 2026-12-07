@@ -1,4 +1,10 @@
-import { fireEvent, render, screen, within } from '@testing-library/react';
+import {
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react';
 import { CV_PREVIEW_URL, PROJECTS } from '../../constants';
 import { ThemeProvider } from '../../theme/ThemeProvider';
 import Home from './Home';
@@ -34,11 +40,11 @@ test('restores the removed projects and labels the hiring challenges', () => {
   const ids = PROJECTS.map(p => p.id);
   expect(ids.slice(0, 6)).toEqual([
     'homelab',
+    'halora',
     'chesskernel',
     'capoaberto',
     'gabarito',
     'pixelhub',
-    'mixtape',
   ]);
   ['oncase', 'festalab', '2048', 'chess'].forEach(id =>
     expect(ids).toContain(id),
@@ -56,11 +62,37 @@ test('restores the removed projects and labels the hiring challenges', () => {
   );
 });
 
-test('loads the CV iframe only after opening the dialog', () => {
+test('shows Halora as the second project with its links and a footer credit', () => {
+  const { container } = renderHome();
+  const card = screen
+    .getByRole('heading', { name: 'Halora' })
+    .closest('article') as HTMLElement;
+  expect(
+    within(card).getByRole('link', { name: 'Code Halora' }),
+  ).toHaveAttribute('href', 'https://github.com/originlabsbr/halora');
+  expect(
+    within(card).getByRole('link', { name: 'Visit Halora' }),
+  ).toHaveAttribute('href', 'https://designsystem.lab.mateuseap.com');
+  expect(within(card).getByText('Design tokens')).toBeInTheDocument();
+  expect(card.querySelector('img')).toHaveAttribute(
+    'src',
+    expect.stringContaining('halora-icon'),
+  );
+  const credit = within(
+    container.querySelector('footer') as HTMLElement,
+  ).getByRole('link', { name: 'Built with Halora' });
+  expect(credit).toHaveAttribute(
+    'href',
+    'https://designsystem.lab.mateuseap.com',
+  );
+});
+
+test('loads the CV iframe only after opening the dialog', async () => {
   const { container } = renderHome();
   expect(container.querySelector('iframe')).toBeNull();
 
   fireEvent.click(screen.getAllByRole('button', { name: 'View my CV' })[0]);
+  await waitFor(() => expect(container.querySelector('iframe')).not.toBeNull());
   const frame = container.querySelector('iframe') as HTMLIFrameElement;
   expect(frame).toHaveAttribute('src', CV_PREVIEW_URL);
   expect(frame).toHaveAttribute('title', 'Mateus Elias CV (PDF preview)');
@@ -70,13 +102,13 @@ test('loads the CV iframe only after opening the dialog', () => {
     expect.stringContaining('export=download'),
   );
 
-  fireEvent.keyDown(document, { key: 'Escape' });
-  expect(container.querySelector('iframe')).toBeNull();
+  fireEvent.click(screen.getByRole('button', { name: 'Close CV viewer' }));
+  await waitFor(() => expect(container.querySelector('iframe')).toBeNull());
   expect(window.location.hash).toBe('');
 });
 
-test('opens the CV dialog from the #cv deep link', () => {
+test('opens the CV dialog from the #cv deep link', async () => {
   window.history.replaceState(null, '', '/#cv');
   const { container } = renderHome();
-  expect(container.querySelector('iframe')).not.toBeNull();
+  await waitFor(() => expect(container.querySelector('iframe')).not.toBeNull());
 });

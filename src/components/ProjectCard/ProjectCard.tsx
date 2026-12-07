@@ -13,6 +13,8 @@ function ProjectCard({
   deployedAppUrl = undefined,
   technologiesUsed,
   thumbnail,
+  thumbnailTile = false,
+  thumbnailBg = undefined,
   color = FALLBACK_COLOR,
   privateRepo = false,
   challenge = false,
@@ -21,46 +23,63 @@ function ProjectCard({
   const hasActions = Boolean(deployedAppUrl || githubRepoUrl || privateRepo);
 
   return (
-    <article className='card' style={{ '--cor': color } as CSSProperties}>
-      <div className='card-top'>
+    <article
+      className='project-card ha-card ha-card--glass ha-card--wash'
+      style={{ '--ha-cor': color } as CSSProperties}
+    >
+      <div className='ha-card__header'>
         {thumbnail && (
-          <img
-            src={thumbnail}
-            alt=''
-            width='48'
-            height='48'
-            loading='lazy'
-            decoding='async'
-            className='badge'
-          />
+          <span
+            className={`ha-media project-media${
+              thumbnailTile ? ' ha-media--transparent project-media--tile' : ''
+            }`}
+            style={
+              thumbnailBg
+                ? ({ '--ha-media-bg': thumbnailBg } as CSSProperties)
+                : undefined
+            }
+          >
+            <img
+              src={thumbnail}
+              alt=''
+              width='48'
+              height='48'
+              loading='lazy'
+              decoding='async'
+            />
+          </span>
         )}
         <div>
-          <h3>{name}</h3>
+          <h3 className='ha-card__title'>{name}</h3>
           {deployedAppUrl && (
-            <span className='status'>{t('projects.live')}</span>
+            <span className='ha-badge ha-badge--live'>
+              {t('projects.live')}
+            </span>
           )}
           {challenge && (
-            <span className='label'>{t('projects.challenge')}</span>
+            <span className='ha-tag card-label'>{t('projects.challenge')}</span>
           )}
         </div>
       </div>
 
-      <p>{description}</p>
+      <p className='ha-card__text'>{description}</p>
 
-      <ul className='tags' aria-label={t('projects.stack')}>
+      <ul className='ha-chip-list card-tags' aria-label={t('projects.stack')}>
         {technologiesUsed.map(technology => (
-          <li key={technology}>{technology}</li>
+          <li key={technology} className='ha-tag'>
+            {technology}
+          </li>
         ))}
       </ul>
 
       {hasActions && (
-        <div className='card-actions'>
+        <div className='ha-card__footer'>
           {deployedAppUrl && (
             <a
               href={deployedAppUrl}
               target='_blank'
               rel='noopener noreferrer'
-              className='btn btn-glass btn-sm'
+              className='ha-button ha-button--secondary ha-button--sm'
               aria-label={`${t('projects.visit')} ${name}`}
             >
               {t('projects.visit')}
@@ -72,7 +91,7 @@ function ProjectCard({
               href={githubRepoUrl}
               target='_blank'
               rel='noopener noreferrer'
-              className='btn btn-glass btn-sm'
+              className='ha-button ha-button--secondary ha-button--sm'
               aria-label={`${t('projects.code')} ${name}`}
             >
               <AiFillGithub aria-hidden='true' />

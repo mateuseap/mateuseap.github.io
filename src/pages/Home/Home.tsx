@@ -1,6 +1,8 @@
+import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FiArrowDown, FiFileText, FiMail, FiMapPin } from 'react-icons/fi';
 import { LuGraduationCap } from 'react-icons/lu';
+import { startParticles } from '@originlabsbr/halora/particles';
 import {
   BLOG_URL,
   CONTACT_EMAIL,
@@ -16,8 +18,7 @@ import Header from '../../components/Header/Header';
 import ProjectCard from '../../components/ProjectCard/ProjectCard';
 import TechnologyCard from '../../components/TechnologyCard/TechnologyCard';
 import Footer from '../../components/Footer/Footer';
-import Particles from '../../components/Particles/Particles';
-import { CvProvider, useCv } from '../../components/CvDialog/CvDialog';
+import CvDialog, { CV_DIALOG_ID } from '../../components/CvDialog/CvDialog';
 
 const GITHUB_URL = 'https://github.com/mateuseap';
 
@@ -29,9 +30,9 @@ function SkillGroup({
   items: Array<TechnologyCardProps>;
 }) {
   return (
-    <div className='skill-group card'>
-      <h3>{title}</h3>
-      <ul className='skill-list'>
+    <div className='skill-group ha-card ha-card--glass'>
+      <h3 className='ha-eyebrow ha-eyebrow--plain'>{title}</h3>
+      <ul className='ha-chip-list'>
         {items.map(tech => (
           <TechnologyCard key={tech.name} {...tech} />
         ))}
@@ -42,20 +43,21 @@ function SkillGroup({
 
 function Home() {
   const { t } = useTranslation();
-  const { openCv } = useCv();
+
+  useEffect(() => startParticles({ canvas: '.ha-particles' }), []);
 
   return (
     <>
-      <a href='#main' className='sr-only-focusable'>
+      <a href='#main' className='ha-skip-link'>
         {t('nav.skip')}
       </a>
-      <div className='page-lights' aria-hidden='true' />
-      <Particles />
+      <div className='ha-page-lights' aria-hidden='true' />
+      <canvas className='ha-particles' aria-hidden='true' />
       <Header />
 
       <main id='main'>
         <section id='top' className='hero' aria-labelledby='hero-title'>
-          <div className='page hero-rise'>
+          <div className='ha-container hero-rise'>
             <img
               src={PROFILE_PICTURE_URL}
               alt='Mateus Elias'
@@ -64,51 +66,52 @@ function Home() {
               height='112'
               draggable='false'
             />
-            <h1 id='hero-title' className='display'>
+            <h1 id='hero-title' className='ha-display'>
               Mateus Elias
             </h1>
-            <p className='eyebrow'>{t('hero.role')}</p>
-            <p className='lede' style={{ marginInline: 'auto' }}>
-              {t('hero.bio')}
-            </p>
-            <div className='hero-meta'>
-              <span>
+            <p className='ha-eyebrow ha-eyebrow--plain'>{t('hero.role')}</p>
+            <p className='ha-lede'>{t('hero.bio')}</p>
+            <ul className='ha-meta hero-meta'>
+              <li className='ha-meta__item'>
                 <LuGraduationCap aria-hidden='true' />
                 {t('hero.education')}
-              </span>
-              <span>
+              </li>
+              <li className='ha-meta__item'>
                 <FiMapPin aria-hidden='true' />
                 {t('hero.location')}
-              </span>
-            </div>
-            <div className='hero-actions'>
-              <button type='button' className='btn btn-acc' onClick={openCv}>
+              </li>
+            </ul>
+            <div className='ha-button-group ha-button-group--center ha-button-group--cols hero-actions'>
+              <button
+                type='button'
+                className='ha-button ha-button--primary'
+                data-ha-dialog-open={CV_DIALOG_ID}
+              >
                 <FiFileText aria-hidden='true' />
                 {t('footer.cv')}
               </button>
-              <a href={`mailto:${CONTACT_EMAIL}`} className='btn btn-glass'>
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                className='ha-button ha-button--secondary'
+              >
                 <FiMail aria-hidden='true' />
                 {t('footer.contact')}
               </a>
               <a
                 href={BLOG_URL}
-                className='btn btn-glass'
+                className='ha-button ha-button--secondary'
                 target='_blank'
                 rel='noopener noreferrer'
               >
                 Blog
               </a>
             </div>
-            <ul
-              className='hero-social'
-              aria-label={t('hero.profiles')}
-              style={{ listStyle: 'none', padding: 0 }}
-            >
+            <ul className='hero-social' aria-label={t('hero.profiles')}>
               {SOCIAL_MEDIAS.map(({ url, Icon, label }) => (
                 <li key={url}>
                   <a
                     href={url}
-                    className='icon-btn'
+                    className='ha-icon-button'
                     target='_blank'
                     rel='noopener noreferrer'
                     aria-label={label}
@@ -122,20 +125,25 @@ function Home() {
           </div>
           <a
             href='#skills'
-            className='icon-btn'
+            className='ha-icon-button hero-more'
             aria-label={t('nav.skills')}
-            style={{ marginTop: 40 }}
           >
             <FiArrowDown aria-hidden='true' />
           </a>
-          <div className='hero-glow' aria-hidden='true' />
+          <div className='ha-glow' aria-hidden='true' />
         </section>
 
-        <section id='skills' className='section' aria-labelledby='skills-title'>
-          <div className='page'>
-            <div className='section-head'>
-              <p className='eyebrow'>{t('skills.eyebrow')}</p>
-              <h2 id='skills-title' className='h2'>
+        <section
+          id='skills'
+          className='ha-section'
+          aria-labelledby='skills-title'
+        >
+          <div className='ha-container'>
+            <div className='ha-section-heading ha-section-heading--center'>
+              <p className='ha-eyebrow ha-eyebrow--plain'>
+                {t('skills.eyebrow')}
+              </p>
+              <h2 id='skills-title' className='ha-h2'>
                 {t('skills.title')}
               </h2>
             </div>
@@ -158,17 +166,19 @@ function Home() {
 
         <section
           id='projects'
-          className='section'
+          className='ha-section'
           aria-labelledby='projects-title'
         >
-          <div className='page'>
-            <div className='section-head'>
-              <p className='eyebrow'>{t('projects.eyebrow')}</p>
-              <h2 id='projects-title' className='h2'>
+          <div className='ha-container'>
+            <div className='ha-section-heading ha-section-heading--center'>
+              <p className='ha-eyebrow ha-eyebrow--plain'>
+                {t('projects.eyebrow')}
+              </p>
+              <h2 id='projects-title' className='ha-h2'>
                 {t('projects.title')}
               </h2>
             </div>
-            <ul className='card-grid'>
+            <ul className='ha-card-grid'>
               {PROJECTS.map(project => (
                 <li key={project.id}>
                   <ProjectCard
@@ -180,23 +190,13 @@ function Home() {
                 </li>
               ))}
             </ul>
-            <p
-              style={{
-                marginTop: 40,
-                textAlign: 'center',
-                color: 'var(--muted)',
-              }}
-            >
+            <p className='see-more'>
               {t('projects.seeMore')}{' '}
               <a
                 href={GITHUB_URL}
                 target='_blank'
                 rel='noopener noreferrer'
-                style={{
-                  color: 'var(--accent-text)',
-                  textDecoration: 'underline',
-                  textUnderlineOffset: 4,
-                }}
+                className='ha-link'
               >
                 @mateuseap
               </a>
@@ -206,16 +206,9 @@ function Home() {
       </main>
 
       <Footer />
+      <CvDialog />
     </>
   );
 }
 
-function HomePage() {
-  return (
-    <CvProvider>
-      <Home />
-    </CvProvider>
-  );
-}
-
-export default HomePage;
+export default Home;

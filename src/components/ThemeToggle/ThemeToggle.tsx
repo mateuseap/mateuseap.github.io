@@ -1,28 +1,20 @@
-import { useTranslation } from 'react-i18next';
 import { FiMoon, FiSun } from 'react-icons/fi';
-import { useTheme } from '../../theme/ThemeProvider';
 
+// Halora handles the click, the aria-label and the title (see ThemeProvider).
+// CSS shows the sun in dark mode and the moon in light mode.
 function ThemeToggle() {
-  const { theme, toggleTheme } = useTheme();
-  const { t } = useTranslation();
-  const isDark = theme === 'dark';
-  const label = t(
-    isDark ? 'header.toggleThemeToLight' : 'header.toggleThemeToDark',
-  );
-
   return (
     <button
       type='button'
-      onClick={toggleTheme}
-      aria-label={label}
-      title={label}
-      className='icon-btn'
+      data-ha-theme-toggle
+      className='ha-icon-button ha-icon-button--sm ha-theme-toggle'
     >
-      {isDark ? (
+      <span className='ha-theme-toggle__sun'>
         <FiSun aria-hidden='true' size={18} />
-      ) : (
+      </span>
+      <span className='ha-theme-toggle__moon'>
         <FiMoon aria-hidden='true' size={18} />
-      )}
+      </span>
     </button>
   );
 }

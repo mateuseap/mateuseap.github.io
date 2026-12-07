@@ -34,6 +34,7 @@
     "items": {
       "2048": "My rendition of the classic single-player sliding tile puzzle game.",
       "homelab": "Self-hosted GitOps platform running k3s on a single VPS, with declarative ArgoCD deployments and end-to-end observability.",
+      "halora": "The Origin Labs design system: tokens, CSS components and accessible behaviors that power this site, the blog, Gabarito and the Origin Labs and HomeLab landing pages.",
       "chesskernel": "Real-time multiplayer chess platform with live games, matchmaking and Stockfish-powered analysis.",
       "capoaberto": "Vehicle history lookup by license plate: restrictions, liens, theft and auction records, debts and fines in a clear report with source and date. A production SaaS with Pix payments, separate web and API services, and a staging environment.",
       "gabarito": "Free practice exams in the real test format, with a timer and explained answers. No signup required.",
@@ -58,7 +59,8 @@
     "contact": "Contact me",
     "cv": "View my CV",
     "pitch": "Open to interesting projects and conversations. Say hello.",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Halora"
   },
   "cv": {
     "title": "Curriculum vitae",

@@ -6,24 +6,8 @@
 
     <meta name="color-scheme" content="light dark" />
 
-    <!-- Set the theme before first paint: stored choice, then system, then light. -->
-    <script>
-      (function () {
-        var root = document.documentElement;
-        try {
-          var stored = localStorage.getItem('theme');
-          var theme =
-            stored === 'light' || stored === 'dark'
-              ? stored
-              : window.matchMedia('(prefers-color-scheme: dark)').matches
-              ? 'dark'
-              : 'light';
-          root.setAttribute('data-theme', theme);
-        } catch (e) {
-          root.setAttribute('data-theme', 'light');
-        }
-      })();
-    </script>
+    <!-- Halora theme-init.js: sets data-theme before first paint (key: theme). -->
+    <script>(function(){var c=document.documentElement,t="light",a="(prefers-color-scheme: dark)";try{var e=localStorage.getItem("theme");e==="light"||e==="dark"?t=e:matchMedia(a).matches&&(t="dark")}catch{try{matchMedia(a).matches&&(t="dark")}catch{}}c.setAttribute("data-theme",t)})();</script>
 
     <title>Mateus Elias | Software Engineer</title>
     <meta

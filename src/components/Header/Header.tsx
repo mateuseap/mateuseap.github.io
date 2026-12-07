@@ -1,7 +1,7 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FiArrowUpRight } from 'react-icons/fi';
-import clsx from 'clsx';
+import { initHeader } from '@originlabsbr/halora/header';
 import { BLOG_URL } from '../../constants';
 import Logo from '../Logo/Logo';
 import ThemeToggle from '../ThemeToggle/ThemeToggle';
@@ -9,24 +9,19 @@ import LanguageSwitcher from '../LanguageSwitcher/LanguageSwitcher';
 
 function Header() {
   const { t } = useTranslation();
-  const [scrolled, setScrolled] = useState(false);
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  // Halora toggles `is-scrolled`: transparent bar at the top, glass pill after.
+  useEffect(() => initHeader(), []);
 
   return (
-    <header className={clsx('topbar', scrolled && 'is-scrolled')}>
-      <div className='topbar-inner'>
-        <a href='#top' className='brand' aria-label='mateuseap'>
+    <header className='ha-header ha-header--compact-brand-md'>
+      <div className='ha-header__bar'>
+        <a href='#top' className='ha-brand ha-brand--mono' aria-label='mateuseap'>
           <Logo size={30} />
-          <span>mateuseap</span>
+          <span className='ha-brand__name'>mateuseap</span>
         </a>
 
-        <nav aria-label={t('nav.label')} className='nav-links'>
+        <nav aria-label={t('nav.label')} className='ha-header__nav'>
           <a href='#skills'>{t('nav.skills')}</a>
           <a href='#projects'>{t('nav.projects')}</a>
           <a href='#contact'>{t('nav.contact')}</a>
@@ -36,7 +31,7 @@ function Header() {
           </a>
         </nav>
 
-        <div className='topbar-tools'>
+        <div className='ha-header__actions'>
           <LanguageSwitcher />
           <ThemeToggle />
         </div>

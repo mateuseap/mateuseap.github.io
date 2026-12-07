@@ -34,6 +34,7 @@
     "items": {
       "2048": "Mi versión del clásico juego de rompecabezas de deslizar fichas para un jugador.",
       "homelab": "Plataforma GitOps autoalojada que ejecuta k3s en un único VPS, con despliegues declarativos mediante ArgoCD y observabilidad completa.",
+      "halora": "El sistema de diseño de Origin Labs: tokens, componentes CSS y comportamientos accesibles que dan vida a este sitio, al blog, a Gabarito y a las landings de Origin Labs y HomeLab.",
       "chesskernel": "Plataforma de ajedrez multijugador en tiempo real con partidas en vivo, emparejamiento y análisis con Stockfish.",
       "capoaberto": "Consulta del historial de un vehículo por placa: restricciones, gravámenes, robo y hurto, subastas, deudas y multas en un informe claro, con fuente y fecha. Un SaaS en producción con pagos por Pix, servicios web y API separados, y un entorno de staging.",
       "gabarito": "Simulacros gratuitos en el formato real del examen, con temporizador y respuestas explicadas. Sin registro.",
@@ -58,7 +59,8 @@
     "contact": "Contáctame",
     "cv": "Ver mi CV",
     "pitch": "Abierto a proyectos y conversaciones interesantes. Saluda.",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "builtWith": "Hecho con Halora"
   },
   "cv": {
     "title": "Currículum vitae",
