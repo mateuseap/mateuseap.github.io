@@ -14,9 +14,9 @@ function Header() {
   useEffect(() => initHeader(), []);
 
   return (
-    <header className='ha-header'>
+    <header className='ha-header ha-header--compact-brand-md'>
       <div className='ha-header__bar'>
-        <a href='#top' className='ha-brand' aria-label='mateuseap'>
+        <a href='#top' className='ha-brand ha-brand--mono' aria-label='mateuseap'>
           <Logo size={30} />
           <span className='ha-brand__name'>mateuseap</span>
         </a>

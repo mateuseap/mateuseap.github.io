@@ -206,7 +206,8 @@ export const PROJECTS: Array<ProjectCardProps> = [
     deployedAppUrl: 'https://mixtape.lab.mateuseap.com',
     technologiesUsed: ['Node.js', 'Express', 'Three.js', 'SQLite'],
     thumbnail: mixtapeIcon,
-    thumbnailTile: true,
+    // The icon is a near-black tile; on its own it blends into the dark card.
+    thumbnailBg: '#35d0a5',
     color: '#35d0a5',
   },
   {

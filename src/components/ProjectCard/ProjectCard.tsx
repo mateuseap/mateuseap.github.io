@@ -30,10 +30,12 @@ function ProjectCard({
       <div className='ha-card__header'>
         {thumbnail && (
           <span
-            className={`project-media${thumbnailTile ? ' project-media--tile' : ''}`}
+            className={`ha-media project-media${
+              thumbnailTile ? ' ha-media--transparent project-media--tile' : ''
+            }`}
             style={
               thumbnailBg
-                ? ({ '--media-bg': thumbnailBg } as CSSProperties)
+                ? ({ '--ha-media-bg': thumbnailBg } as CSSProperties)
                 : undefined
             }
           >
