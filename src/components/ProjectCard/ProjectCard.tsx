@@ -29,7 +29,7 @@ function ProjectCard({
       <div className='ha-card__header'>
         {thumbnail && (
           <span
-            className={`project-media--bare${
+            className={`ha-media ha-media--bare project-media${
               thumbnailBg ? ' project-media--tile' : ''
             }`}
             style={
