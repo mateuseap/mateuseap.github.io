@@ -112,3 +112,47 @@ test('opens the CV dialog from the #cv deep link', async () => {
   const { container } = renderHome();
   await waitFor(() => expect(container.querySelector('iframe')).not.toBeNull());
 });
+
+test('lists every nav link and the CV action in the phone menu', () => {
+  renderHome();
+  const menu = document.getElementById('site-menu') as HTMLElement;
+  expect(menu).toHaveAttribute('hidden');
+  const hrefs = within(menu)
+    .getAllByRole('link', { hidden: true })
+    .map(a => a.getAttribute('href'));
+  expect(hrefs).toEqual([
+    '#skills',
+    '#projects',
+    '#contact',
+    expect.stringContaining('blog'),
+  ]);
+  expect(
+    within(menu).getByRole('button', { name: 'View my CV', hidden: true }),
+  ).toBeInTheDocument();
+});
+
+test('opens the phone menu and closes it when the CV action opens the dialog', async () => {
+  const { container } = renderHome();
+  const toggle = screen.getByRole('button', { name: 'Open menu' });
+  const menu = document.getElementById('site-menu') as HTMLElement;
+  fireEvent.click(toggle);
+  expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  expect(toggle).toHaveAccessibleName('Close menu');
+  expect(menu).not.toHaveAttribute('hidden');
+
+  fireEvent.click(within(menu).getByRole('button', { name: 'View my CV' }));
+  await waitFor(() => expect(container.querySelector('iframe')).not.toBeNull());
+  expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  expect(menu).toHaveAttribute('hidden');
+});
+
+test('scrolls to the section named in the URL hash on load', () => {
+  const scrollIntoView = jest.fn();
+  Element.prototype.scrollIntoView = scrollIntoView;
+  window.history.replaceState(null, '', '/#projects');
+  const { container } = renderHome();
+  expect(scrollIntoView).toHaveBeenCalledTimes(1);
+  expect(scrollIntoView.mock.instances[0]).toBe(
+    container.querySelector('#projects'),
+  );
+});
