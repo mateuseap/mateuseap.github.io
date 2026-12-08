@@ -16,7 +16,7 @@ function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer id='contact' className='ha-footer'>
+    <footer id='contact' className='ha-footer ha-anchor'>
       <div className='ha-container'>
         <div className='ha-footer__grid'>
           <div className='footer-cta'>

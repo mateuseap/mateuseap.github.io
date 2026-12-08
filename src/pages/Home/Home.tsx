@@ -41,8 +41,30 @@ function SkillGroup({
   );
 }
 
+/**
+ * The page renders on the client, so the browser has no target to scroll to
+ * when it parses `/#projects`. Jump there once the sections exist, and again
+ * after load in case images or fonts moved the layout. The `#cv` dialog
+ * link is handled by Halora and is not a scroll target.
+ */
+function useHashScroll() {
+  useEffect(() => {
+    const target = () => {
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      return id && id !== CV_DIALOG_ID ? document.getElementById(id) : null;
+    };
+    const jump = () =>
+      target()?.scrollIntoView({ behavior: 'instant' as ScrollBehavior });
+    jump();
+    if (document.readyState === 'complete') return undefined;
+    window.addEventListener('load', jump, { once: true });
+    return () => window.removeEventListener('load', jump);
+  }, []);
+}
+
 function Home() {
   const { t } = useTranslation();
+  useHashScroll();
 
   useEffect(() => startParticles({ canvas: '.ha-particles' }), []);
 

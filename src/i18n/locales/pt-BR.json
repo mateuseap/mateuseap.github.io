@@ -10,6 +10,9 @@
     "projects": "Projetos",
     "skills": "Habilidades",
     "contact": "Contato",
+    "menu": "Menu",
+    "menuOpen": "Abrir menu",
+    "menuClose": "Fechar menu",
     "skip": "Pular para o conteúdo"
   },
   "hero": {
