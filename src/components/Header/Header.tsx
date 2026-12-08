@@ -75,7 +75,7 @@ function Header() {
         aria-label={t('nav.menu')}
         hidden
       >
-        <ul className='ha-header__panel-links' role='list'>
+        <ul className='ha-header__panel-links'>
           <li>
             <a href='#skills'>{t('nav.skills')}</a>
           </li>
