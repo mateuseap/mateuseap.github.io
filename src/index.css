@@ -222,6 +222,11 @@
 }
 
 /* ---------- footer ---------- */
+/* #contact lands on the footer content, not on its top padding. */
+.ha-footer {
+  --ha-anchor-pad: 56px;
+}
+
 .footer-cta {
   display: flex;
   flex-direction: column;
@@ -403,6 +408,7 @@
   }
 
   .ha-footer {
+    --ha-anchor-pad: 40px;
     padding-block: 40px 32px;
   }
 

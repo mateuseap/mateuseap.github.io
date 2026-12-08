@@ -4,7 +4,7 @@
   "private": true,
   "homepage": "https://www.mateuseap.com",
   "dependencies": {
-    "@originlabsbr/halora": "https://github.com/originlabsbr/halora/releases/download/v0.3.2/originlabsbr-halora-0.3.2.tgz",
+    "@originlabsbr/halora": "https://github.com/originlabsbr/halora/releases/download/v0.4.0/originlabsbr-halora-0.4.0.tgz",
     "@testing-library/jest-dom": "^5.16.4",
     "@testing-library/react": "^13.3.0",
     "@testing-library/user-event": "^13.5.0",
