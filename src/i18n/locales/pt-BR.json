@@ -44,6 +44,7 @@
       "gabarito": "Simulados gratuitos no formato real da prova, com cronômetro e respostas explicadas. Sem cadastro.",
       "pixelhub": "Mundo virtual 2D no estilo Gather, onde os jogadores se movem pelo mapa e conversam por voz baseada em proximidade.",
       "mixtape": "Uma biblioteca aberta e sem login de equipamentos de som 3D interativos: um player MP3 de roda de cliques e um CD player, construída com Three.js e um backend em Node.js/Express.",
+      "rabisco": "Um jogo de desenho para sala de aula: todo mundo desenha no celular enquanto uma rede neural pequena, rodando no próprio aparelho com inferência escrita à mão em TypeScript, tenta adivinhar cada rabisco cinco vezes por segundo.",
       "domino": "Um jogo de Dominó multiplayer em tempo real para dois jogadores, feito com React e Flask-SocketIO.",
       "palavrinha": "Um jogo de adivinhar palavras inspirado no Wordle, feito para falantes de português.",
       "frogNinja": "Um envolvente jogo de plataforma 2D estrelado por um sapo, cheio de pulos, obstáculos e surpresas.",
