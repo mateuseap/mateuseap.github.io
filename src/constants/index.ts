@@ -56,6 +56,7 @@ import mixtapeIcon from '../assets/mixtape-icon.svg';
 import capoabertoIcon from '../assets/capoaberto-icon.svg';
 import gabaritoIcon from '../assets/gabarito-icon.svg';
 import haloraIcon from '../assets/halora-icon.svg';
+import rabiscoIcon from '../assets/rabisco-icon.svg';
 import festalabIcon from '../assets/festalab-icon.png';
 import type { TechnologyCardProps, ProjectCardProps } from '../types';
 
@@ -201,6 +202,16 @@ export const PROJECTS: Array<ProjectCardProps> = [
     technologiesUsed: ['Node.js', 'Express', 'Three.js', 'SQLite'],
     thumbnail: mixtapeIcon,
     color: '#35d0a5',
+  },
+  {
+    id: 'rabisco',
+    name: 'Rabisco',
+    githubRepoUrl:
+      'https://github.com/mateuseap/media-interaction/tree/master/movimento-3/rabisco',
+    deployedAppUrl: 'https://rabisco.lab.mateuseap.com',
+    technologiesUsed: ['TypeScript', 'CNN', 'MQTT', 'nginx'],
+    thumbnail: rabiscoIcon,
+    color: '#ff5d8f',
   },
   {
     id: 'domino',
