@@ -39,12 +39,12 @@ test('restores the removed projects and labels the hiring challenges', () => {
   renderHome();
   const ids = PROJECTS.map(p => p.id);
   expect(ids.slice(0, 6)).toEqual([
-    'homelab',
-    'halora',
-    'chesskernel',
     'capoaberto',
-    'gabarito',
+    'bemcasado',
+    'chesskernel',
     'pixelhub',
+    'rabisco',
+    'mixtape',
   ]);
   ['oncase', 'festalab', '2048', 'chess'].forEach(id =>
     expect(ids).toContain(id),
