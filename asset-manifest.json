@@ -1,22 +1,23 @@
 {
   "files": {
     "main.css": "/static/css/main.1baac839.css",
-    "main.js": "/static/js/main.995401d0.js",
+    "main.js": "/static/js/main.aa2148a3.js",
     "static/media/avatar.jpg": "/static/media/avatar.e97098cb1818219233d5.jpg",
     "index.html": "/index.html",
     "static/media/halora-icon.svg": "/static/media/halora-icon.4f520731ca8c47422e684eab23f0836c.svg",
     "static/media/capoaberto-icon.svg": "/static/media/capoaberto-icon.1b0bdc4e170fad374555663a849bb76f.svg",
     "static/media/chesskernel-icon.svg": "/static/media/chesskernel-icon.8ed143a8191d2ba8e201727a7eda2f6a.svg",
+    "static/media/bemcasado-icon.svg": "/static/media/bemcasado-icon.a49c4331a37edd9ae7d129186150a77c.svg",
     "static/media/homelab-icon.svg": "/static/media/homelab-icon.a584f6e0869364eb71e7b2ff899e1f6b.svg",
     "static/media/mixtape-icon.svg": "/static/media/mixtape-icon.5defee2adc459910285d9fcd2d42ebc3.svg",
     "static/media/pixelhub-icon.svg": "/static/media/pixelhub-icon.db1848a530b03426d81ac55879892b08.svg",
     "static/media/rabisco-icon.svg": "/static/media/rabisco-icon.f8efaff4f47746b4a77418282da91c02.svg",
     "static/media/gabarito-icon.svg": "/static/media/gabarito-icon.27faa5cdea55bc6628c15c1f6f50f25e.svg",
     "main.1baac839.css.map": "/static/css/main.1baac839.css.map",
-    "main.995401d0.js.map": "/static/js/main.995401d0.js.map"
+    "main.aa2148a3.js.map": "/static/js/main.aa2148a3.js.map"
   },
   "entrypoints": [
     "static/css/main.1baac839.css",
-    "static/js/main.995401d0.js"
+    "static/js/main.aa2148a3.js"
   ]
 }
