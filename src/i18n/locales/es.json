@@ -45,6 +45,7 @@
       "pixelhub": "Mundo virtual 2D al estilo Gather, donde los jugadores se mueven por el mapa y hablan mediante chat de voz por proximidad.",
       "mixtape": "Una biblioteca abierta y sin inicio de sesión de equipos de sonido 3D interactivos: un reproductor MP3 de rueda de clics y un reproductor de CD, construida con Three.js y un backend en Node.js/Express.",
       "rabisco": "Un juego de dibujo para el aula: todos dibujan en el celular mientras una pequeña red neuronal, que corre en el propio dispositivo con inferencia escrita a mano en TypeScript, adivina cada garabato cinco veces por segundo.",
+      "bemcasado": "Un muro privado de fotos y videos para cada boda, vendido a parejas y organizadores de bodas: los invitados escanean la invitación QR de su mesa y envían fotos y videos en calidad original desde el navegador, sin app ni cuenta, a un muro en vivo que la pareja personaliza.",
       "domino": "Un juego de Dominó multijugador en tiempo real para dos jugadores, hecho con React y Flask-SocketIO.",
       "palavrinha": "Un juego de adivinar palabras inspirado en Wordle, diseñado para hablantes de portugués.",
       "frogNinja": "Un atractivo juego de plataformas 2D protagonizado por una rana, lleno de saltos, obstáculos y sorpresas.",
