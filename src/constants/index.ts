@@ -139,7 +139,7 @@ export const PROJECTS: Array<ProjectCardProps> = [
   {
     id: 'bemcasado',
     name: 'Bem-casado',
-    deployedAppUrl: 'https://bemcasado.lab.mateuseap.com',
+    deployedAppUrl: 'https://usebemcasado.com.br',
     privateRepo: true,
     technologiesUsed: ['Python', 'JavaScript', 'Docker', 'k3s'],
     thumbnail: bemcasadoIcon,
