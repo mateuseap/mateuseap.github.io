@@ -57,6 +57,7 @@ import capoabertoIcon from '../assets/capoaberto-icon.svg';
 import gabaritoIcon from '../assets/gabarito-icon.svg';
 import haloraIcon from '../assets/halora-icon.svg';
 import rabiscoIcon from '../assets/rabisco-icon.svg';
+import bemcasadoIcon from '../assets/bemcasado-icon.svg';
 import festalabIcon from '../assets/festalab-icon.png';
 import type { TechnologyCardProps, ProjectCardProps } from '../types';
 
@@ -212,6 +213,15 @@ export const PROJECTS: Array<ProjectCardProps> = [
     technologiesUsed: ['TypeScript', 'CNN', 'MQTT', 'nginx'],
     thumbnail: rabiscoIcon,
     color: '#ff5d8f',
+  },
+  {
+    id: 'bemcasado',
+    name: 'Bem-casado',
+    deployedAppUrl: 'https://bemcasado.lab.mateuseap.com',
+    privateRepo: true,
+    technologiesUsed: ['Python', 'JavaScript', 'Docker', 'k3s'],
+    thumbnail: bemcasadoIcon,
+    color: '#d49a7b',
   },
   {
     id: 'domino',
