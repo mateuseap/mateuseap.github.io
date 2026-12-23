@@ -45,7 +45,7 @@
       "pixelhub": "Gather-style 2D virtual world where players move around a map and talk through proximity-based voice chat.",
       "mixtape": "An open, no-login library of interactive 3D sound equipment: an MP3 click-wheel player and a CD player, built with Three.js and a Node.js/Express backend.",
       "rabisco": "A classroom drawing game: everyone draws on their phone while a small neural network, running on the device with hand-written TypeScript inference, guesses each sketch five times per second.",
-      "bemcasado": "A private photo and video wall for each wedding, sold to couples and wedding planners: guests scan a QR invite on their table and send photos and videos in original quality from the browser, with no app or account, to a live wall the couple customizes.",
+      "bemcasado": "A private photo and video wall for each wedding, bought online with Pix: guests scan a QR invite on their table and send photos and videos in original quality from the browser, with no app or account, to a live wall the couple customizes. Media is encrypted at rest.",
       "domino": "A real-time multiplayer Domino game for two players, built with React and Flask-SocketIO.",
       "palavrinha": "A word-guessing game inspired by Wordle, designed for Portuguese speakers.",
       "frogNinja": "An engaging 2D platformer featuring a frog, packed with jumps, obstacles and surprises.",
