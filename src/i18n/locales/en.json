@@ -37,7 +37,7 @@
     "seeMore": "See more of my projects at",
     "items": {
       "2048": "My rendition of the classic single-player sliding tile puzzle game.",
-      "homelab": "Self-hosted GitOps platform running k3s on a single VPS, with declarative ArgoCD deployments and end-to-end observability.",
+      "homelab": "Self-hosted GitOps platform running k3s on a single VPS and run from Core, a control plane of my own: cleaning, backups, updates, addresses, new projects and security fixes in one page, with ArgoCD deploys and end-to-end observability.",
       "halora": "The Origin Labs design system: tokens, CSS components and accessible behaviors that power this site, the blog, Gabarito and the Origin Labs and HomeLab landing pages.",
       "chesskernel": "Real-time multiplayer chess platform with live games, matchmaking and Stockfish-powered analysis.",
       "capoaberto": "Vehicle history lookup by license plate: restrictions, liens, theft and auction records, debts and fines in a clear report with source and date. A production SaaS with Pix payments, separate web and API services, and a staging environment.",
