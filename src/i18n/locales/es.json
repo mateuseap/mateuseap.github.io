@@ -37,7 +37,7 @@
     "seeMore": "Ve más de mis proyectos en",
     "items": {
       "2048": "Mi versión del clásico juego de rompecabezas de deslizar fichas para un jugador.",
-      "homelab": "Plataforma GitOps autoalojada que ejecuta k3s en un único VPS, con despliegues declarativos mediante ArgoCD y observabilidad completa.",
+      "homelab": "Plataforma GitOps autoalojada con k3s en un único VPS, operada desde Core, un panel de control propio: limpieza, copias, actualizaciones, direcciones, proyectos nuevos y correcciones de seguridad en una página, con despliegues mediante ArgoCD y observabilidad completa.",
       "halora": "El sistema de diseño de Origin Labs: tokens, componentes CSS y comportamientos accesibles que dan vida a este sitio, al blog, a Gabarito y a las landings de Origin Labs y HomeLab.",
       "chesskernel": "Plataforma de ajedrez multijugador en tiempo real con partidas en vivo, emparejamiento y análisis con Stockfish.",
       "capoaberto": "Consulta del historial de un vehículo por placa: restricciones, gravámenes, robo y hurto, subastas, deudas y multas en un informe claro, con fuente y fecha. Un SaaS en producción con pagos por Pix, servicios web y API separados, y un entorno de staging.",
