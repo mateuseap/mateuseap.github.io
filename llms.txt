@@ -7,29 +7,29 @@
 
 ## Projects
 
-- Capô Aberto: Vehicle history lookup by license plate: restrictions, liens, theft and auction records, debts and fines in a clear report with source and date. A production SaaS with Pix payments, separate web and API services, and a staging environment. https://capoaberto.com.br
-- Licitação na Mão: Finds the public tenders that serve each company in Brazil: about 26 thousand open at once, drawn as lights on a map in WebGL. A CNPJ or a word is enough to see the right ones, and each company gets a panel with value, deadline, tasks and warnings in the calendar of the phone. In closed test, with a search open to everyone. https://licitacaonamao.com.br
-- Bem-casado: A private photo and video wall for each wedding, bought online with Pix: guests scan a QR invite on their table and send photos and videos in original quality from the browser, with no app or account, to a live wall the couple customizes. Media is encrypted at rest. https://usebemcasado.com.br
-- ChessKernel: Real-time multiplayer chess platform with live games, matchmaking and Stockfish-powered analysis. https://chesskernel.com , https://github.com/mateuseap/chesskernel
-- PixelHub: Gather-style 2D virtual world where players move around a map and talk through proximity-based voice chat. https://pixelhub.lab.mateuseap.com , https://github.com/mateuseap/pixelhub
-- Rabisco: A classroom drawing game: everyone draws on their phone while a small neural network, running on the device with hand-written TypeScript inference, guesses each sketch five times per second. https://rabisco.lab.mateuseap.com , https://github.com/mateuseap/media-interaction/tree/master/movimento-3/rabisco
-- Mixtape: An open, no-login library of interactive 3D sound equipment: an MP3 click-wheel player and a CD player, built with Three.js and a Node.js/Express backend. https://mixtape.lab.mateuseap.com , https://github.com/mateuseap/mixtape
-- Gabarito: Free practice exams in the real test format, with a timer and explained answers. No signup required. https://gabarito.lab.mateuseap.com , https://github.com/mateuseap/gabarito
-- Halora: The Origin Labs design system: tokens, CSS components and accessible behaviors that power this site, the blog, Gabarito and the Origin Labs and HomeLab landing pages. https://designsystem.lab.mateuseap.com , https://github.com/originlabsbr/halora
-- HomeLab: Self-hosted GitOps platform running k3s on a single VPS and run from Core, a control plane of my own: cleaning, backups, updates, addresses, new projects and security fixes in one page, with ArgoCD deploys and end-to-end observability. https://homelab.mateuseap.com , https://github.com/mateuseap/homelab
-- Domino: A real-time multiplayer Domino game for two players, built with React and Flask-SocketIO. https://domino-lovat.vercel.app/ , https://github.com/mateuseap/domino/
-- Palavrinha: A word-guessing game inspired by Wordle, designed for Portuguese speakers. https://www.mateuseap.com/palavrinha/ , https://github.com/mateuseap/palavrinha/
-- 2048: My rendition of the classic single-player sliding tile puzzle game. https://www.mateuseap.com/2048/ , https://github.com/mateuseap/2048/
-- Frog Ninja: An engaging 2D platformer featuring a frog, packed with jumps, obstacles and surprises. https://beta.simmer.io/@Meap018/frog-ninja
-- Chess: The classic chess game, built from scratch in Python. https://github.com/mateuseap/chess/
-- Oncase Full Stack Challenge: A web application for managing user data and presenting it through an interactive dashboard. https://github.com/mateuseap/oncase-challenge/
-- FestaLab Challenge: A user management dashboard with registration, editing, deletion, listing, pagination and search. https://github.com/mateuseap/festalab-challenge
+- [Capô Aberto](https://capoaberto.com.br): Vehicle history lookup by license plate: restrictions, liens, theft and auction records, debts and fines in a clear report with source and date. A production SaaS with Pix payments, separate web and API services, and a staging environment.
+- [Licitação na Mão](https://licitacaonamao.com.br): Finds the public tenders that serve each company in Brazil: about 26 thousand open at once, drawn as lights on a map in WebGL. A CNPJ or a word is enough to see the right ones, and each company gets a panel with value, deadline, tasks and warnings in the calendar of the phone. In closed test, with a search open to everyone.
+- [Bem-casado](https://usebemcasado.com.br): A private photo and video wall for each wedding, bought online with Pix: guests scan a QR invite on their table and send photos and videos in original quality from the browser, with no app or account, to a live wall the couple customizes. Media is encrypted at rest.
+- [ChessKernel](https://chesskernel.com): Real-time multiplayer chess platform with live games, matchmaking and Stockfish-powered analysis. ([code](https://github.com/mateuseap/chesskernel))
+- [PixelHub](https://pixelhub.lab.mateuseap.com): Gather-style 2D virtual world where players move around a map and talk through proximity-based voice chat. ([code](https://github.com/mateuseap/pixelhub))
+- [Rabisco](https://rabisco.lab.mateuseap.com): A classroom drawing game: everyone draws on their phone while a small neural network, running on the device with hand-written TypeScript inference, guesses each sketch five times per second. ([code](https://github.com/mateuseap/media-interaction/tree/master/movimento-3/rabisco))
+- [Mixtape](https://mixtape.lab.mateuseap.com): An open, no-login library of interactive 3D sound equipment: an MP3 click-wheel player and a CD player, built with Three.js and a Node.js/Express backend. ([code](https://github.com/mateuseap/mixtape))
+- [Gabarito](https://gabarito.lab.mateuseap.com): Free practice exams in the real test format, with a timer and explained answers. No signup required. ([code](https://github.com/mateuseap/gabarito))
+- [Halora](https://designsystem.lab.mateuseap.com): The Origin Labs design system: tokens, CSS components and accessible behaviors that power this site, the blog, Gabarito and the Origin Labs and HomeLab landing pages. ([code](https://github.com/originlabsbr/halora))
+- [HomeLab](https://homelab.mateuseap.com): Self-hosted GitOps platform running k3s on a single VPS and run from Core, a control plane of my own: cleaning, backups, updates, addresses, new projects and security fixes in one page, with ArgoCD deploys and end-to-end observability. ([code](https://github.com/mateuseap/homelab))
+- [Domino](https://domino-lovat.vercel.app/): A real-time multiplayer Domino game for two players, built with React and Flask-SocketIO. ([code](https://github.com/mateuseap/domino/))
+- [Palavrinha](https://www.mateuseap.com/palavrinha/): A word-guessing game inspired by Wordle, designed for Portuguese speakers. ([code](https://github.com/mateuseap/palavrinha/))
+- [2048](https://www.mateuseap.com/2048/): My rendition of the classic single-player sliding tile puzzle game. ([code](https://github.com/mateuseap/2048/))
+- [Frog Ninja](https://beta.simmer.io/@Meap018/frog-ninja): An engaging 2D platformer featuring a frog, packed with jumps, obstacles and surprises.
+- [Chess](https://github.com/mateuseap/chess/): The classic chess game, built from scratch in Python.
+- [Oncase Full Stack Challenge](https://github.com/mateuseap/oncase-challenge/): A web application for managing user data and presenting it through an interactive dashboard.
+- [FestaLab Challenge](https://github.com/mateuseap/festalab-challenge): A user management dashboard with registration, editing, deletion, listing, pagination and search.
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/mateuseliasdeandradepereira/
-- GitHub: https://github.com/mateuseap
-- Credly: https://www.credly.com/users/mateuseap/badges/credly
-- LeetCode: https://leetcode.com/u/meap/
-- Medium: https://medium.com/@mateuselias
-- Blog: https://blog.mateuseap.com
+- [LinkedIn](https://www.linkedin.com/in/mateuseliasdeandradepereira/)
+- [GitHub](https://github.com/mateuseap)
+- [Credly](https://www.credly.com/users/mateuseap/badges/credly)
+- [LeetCode](https://leetcode.com/u/meap/)
+- [Medium](https://medium.com/@mateuselias)
+- [Blog](https://blog.mateuseap.com)
