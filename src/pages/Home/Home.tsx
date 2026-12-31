@@ -42,8 +42,8 @@ function SkillGroup({
 }
 
 /**
- * The page renders on the client, so the browser has no target to scroll to
- * when it parses `/#projects`. Jump there once the sections exist, and again
+ * A page drawn on the client (dev server, another language) has no target to
+ * scroll to when the browser parses `/#projects`. Jump there once the sections exist, and again
  * after load in case images or fonts moved the layout. The `#cv` dialog
  * link is handled by Halora and is not a scroll target.
  */
