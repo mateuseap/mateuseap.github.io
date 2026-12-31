@@ -75,6 +75,8 @@ function CvDialog() {
             aria-label={t('cv.close')}
             title={t('cv.close')}
             autoFocus
+            // the build drops the attribute React writes on the server only
+            suppressHydrationWarning
           >
             <FiX aria-hidden='true' />
           </button>

@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FiFileText, FiMail } from 'react-icons/fi';
 import {
@@ -14,6 +15,9 @@ const PHONE_HREF = 'tel:+5581984388381';
 
 function Footer() {
   const { t } = useTranslation();
+  // The year written by the build may be last year's: draw it again once running.
+  const [running, setRunning] = useState(false);
+  useEffect(() => setRunning(true), []);
 
   return (
     <footer id='contact' className='ha-footer ha-anchor'>
@@ -74,7 +78,11 @@ function Footer() {
 
         <div className='ha-footer__bottom footer-bottom'>
           <p>
-            &copy; {new Date().getFullYear()} Mateus Elias. {t('footer.rights')}
+            &copy;{' '}
+            <span key={String(running)} suppressHydrationWarning>
+              {new Date().getFullYear()}
+            </span>{' '}
+            Mateus Elias. {t('footer.rights')}
           </p>
           <a
             href={HALORA_URL}
