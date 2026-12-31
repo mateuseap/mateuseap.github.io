@@ -38,8 +38,9 @@ test('places Skills above Projects', () => {
 test('restores the removed projects and labels the hiring challenges', () => {
   renderHome();
   const ids = PROJECTS.map(p => p.id);
-  expect(ids.slice(0, 6)).toEqual([
+  expect(ids.slice(0, 7)).toEqual([
     'capoaberto',
+    'licitacao',
     'bemcasado',
     'chesskernel',
     'pixelhub',

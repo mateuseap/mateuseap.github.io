@@ -58,6 +58,7 @@ import gabaritoIcon from '../assets/gabarito-icon.svg';
 import haloraIcon from '../assets/halora-icon.svg';
 import rabiscoIcon from '../assets/rabisco-icon.svg';
 import bemcasadoIcon from '../assets/bemcasado-icon.svg';
+import licitacaoIcon from '../assets/licitacao-icon.svg';
 import festalabIcon from '../assets/festalab-icon.png';
 import type { TechnologyCardProps, ProjectCardProps } from '../types';
 
@@ -135,6 +136,15 @@ export const PROJECTS: Array<ProjectCardProps> = [
     technologiesUsed: ['Next.js', 'Pix', 'REST API', 'Kubernetes'],
     thumbnail: capoabertoIcon,
     color: '#1558c0',
+  },
+  {
+    id: 'licitacao',
+    name: 'Licitação na Mão',
+    deployedAppUrl: 'https://licitacaonamao.com.br',
+    privateRepo: true,
+    technologiesUsed: ['TypeScript', 'React', 'Hono', 'PostgreSQL', 'WebGL'],
+    thumbnail: licitacaoIcon,
+    color: '#2459f5',
   },
   {
     id: 'bemcasado',
