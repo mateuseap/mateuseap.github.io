@@ -27,7 +27,7 @@ Open [http://localhost:3000](http://localhost:3000) to view it in the browser. T
 
 ## 🧙‍♂️ Useful commands
 
-Build the project:
+Build the project (it also writes the English page into `build/index.html` and generates `build/llms.txt`, see `prerender.js`, so that search engines read it without running scripts):
 
 ```bash
 npm run build

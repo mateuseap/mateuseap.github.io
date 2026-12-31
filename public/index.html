@@ -9,6 +9,10 @@
     <!-- Halora theme-init.js: sets data-theme before first paint (key: theme). -->
     <script>(function(){var c=document.documentElement,t="light",a="(prefers-color-scheme: dark)";try{var e=localStorage.getItem("theme");e==="light"||e==="dark"?t=e:matchMedia(a).matches&&(t="dark")}catch{try{matchMedia(a).matches&&(t="dark")}catch{}}c.setAttribute("data-theme",t)})();</script>
 
+    <!-- The build writes the page in English; with another stored language it stays unseen until drawn. -->
+    <script>try{var l=localStorage.getItem("language");"pt-BR"!==l&&"es"!==l||document.documentElement.classList.add("translating")}catch{}</script>
+    <style>.translating #root{display:none}</style>
+
     <title>Mateus Elias | Software Engineer</title>
     <meta
       name="description"
@@ -97,7 +101,6 @@
     </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to view this site.</noscript>
     <div id="root"></div>
   </body>
 </html>
