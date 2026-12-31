@@ -20,8 +20,8 @@ export const written = () =>
 const projects = () =>
   PROJECTS.map(({ id, name, deployedAppUrl, githubRepoUrl }) => {
     const items: Record<string, string> = en.projects.items;
-    const links = [deployedAppUrl, githubRepoUrl].filter(Boolean).join(' , ');
-    return `- ${name}: ${items[id]} ${links}`;
+    const [url, code] = [deployedAppUrl, githubRepoUrl].filter(Boolean);
+    return `- ${url ? `[${name}](${url})` : name}: ${items[id]}${code ? ` ([code](${code}))` : ''}`;
   }).join('\n');
 
 export const llms = () => `# Mateus Elias
@@ -37,6 +37,6 @@ ${projects()}
 
 ## ${en.footer.connect}
 
-${SOCIAL_MEDIAS.map(({ label, url }) => `- ${label}: ${url}`).join('\n')}
-- Blog: ${BLOG_URL}
+${SOCIAL_MEDIAS.map(({ label, url }) => `- [${label}](${url})`).join('\n')}
+- [Blog](${BLOG_URL})
 `;
