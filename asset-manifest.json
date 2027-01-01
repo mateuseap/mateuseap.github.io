@@ -1,10 +1,11 @@
 {
   "files": {
     "main.css": "/static/css/main.1baac839.css",
-    "main.js": "/static/js/main.ab0ad385.js",
+    "main.js": "/static/js/main.45806fdb.js",
     "static/media/avatar.jpg": "/static/media/avatar.e97098cb1818219233d5.jpg",
     "index.html": "/index.html",
     "static/media/halora-icon.svg": "/static/media/halora-icon.4f520731ca8c47422e684eab23f0836c.svg",
+    "static/media/radiola-icon.svg": "/static/media/radiola-icon.825b7b2485e1f4812a26363ed5bffcd2.svg",
     "static/media/capoaberto-icon.svg": "/static/media/capoaberto-icon.1b0bdc4e170fad374555663a849bb76f.svg",
     "static/media/chesskernel-icon.svg": "/static/media/chesskernel-icon.8ed143a8191d2ba8e201727a7eda2f6a.svg",
     "static/media/licitacao-icon.svg": "/static/media/licitacao-icon.1b76e9f18f4b0a9a912019b2a990c636.svg",
@@ -15,10 +16,10 @@
     "static/media/rabisco-icon.svg": "/static/media/rabisco-icon.f8efaff4f47746b4a77418282da91c02.svg",
     "static/media/gabarito-icon.svg": "/static/media/gabarito-icon.27faa5cdea55bc6628c15c1f6f50f25e.svg",
     "main.1baac839.css.map": "/static/css/main.1baac839.css.map",
-    "main.ab0ad385.js.map": "/static/js/main.ab0ad385.js.map"
+    "main.45806fdb.js.map": "/static/js/main.45806fdb.js.map"
   },
   "entrypoints": [
     "static/css/main.1baac839.css",
-    "static/js/main.ab0ad385.js"
+    "static/js/main.45806fdb.js"
   ]
 }
