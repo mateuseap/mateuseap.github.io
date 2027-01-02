@@ -44,6 +44,7 @@
       "licitacao": "Finds the public tenders that serve each company in Brazil: about 26 thousand open at once, drawn as lights on a map in WebGL. A CNPJ or a word is enough to see the right ones, and each company gets a panel with value, deadline, tasks and warnings in the calendar of the phone. In closed test, with a search open to everyone.",
       "gabarito": "Free practice exams in the real test format, with a timer and explained answers. No signup required.",
       "pixelhub": "Gather-style 2D virtual world where players move around a map and talk through proximity-based voice chat.",
+      "recifeEntregas": "A motorbike game in the real centre of Recife, rebuilt from OpenStreetMap and played in the browser, on computers and phones: deliver, save money and fill the garage with six bikes, or just ride. Light, facades, sounds and traffic are all made by code.",
       "radiola": "An open source desktop app for the second monitor: a record player that shows what is playing in Spotify, YouTube Music or any player, lit by the hour of the day, and keeps every album heard on a shelf.",
       "mixtape": "An open, no-login library of interactive 3D sound equipment: an MP3 click-wheel player and a CD player, built with Three.js and a Node.js/Express backend.",
       "rabisco": "A classroom drawing game: everyone draws on their phone while a small neural network, running on the device with hand-written TypeScript inference, guesses each sketch five times per second.",
