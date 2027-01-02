@@ -54,6 +54,7 @@ import chesskernelIcon from '../assets/chesskernel-icon.svg';
 import pixelhubIcon from '../assets/pixelhub-icon.svg';
 import mixtapeIcon from '../assets/mixtape-icon.svg';
 import radiolaIcon from '../assets/radiola-icon.svg';
+import recifeEntregasIcon from '../assets/recife-entregas-icon.svg';
 import capoabertoIcon from '../assets/capoaberto-icon.svg';
 import gabaritoIcon from '../assets/gabarito-icon.svg';
 import haloraIcon from '../assets/halora-icon.svg';
@@ -190,6 +191,15 @@ export const PROJECTS: Array<ProjectCardProps> = [
     technologiesUsed: ['TypeScript', 'CNN', 'MQTT', 'nginx'],
     thumbnail: rabiscoIcon,
     color: '#ff5d8f',
+  },
+  {
+    id: 'recifeEntregas',
+    name: 'Recife Entregas',
+    githubRepoUrl: 'https://github.com/mateuseap/recife-entregas',
+    deployedAppUrl: 'https://recife-entregas.lab.mateuseap.com',
+    technologiesUsed: ['Three.js', 'GLSL', 'JavaScript', 'Blender', 'Python'],
+    thumbnail: recifeEntregasIcon,
+    color: '#ffc21a',
   },
   {
     id: 'radiola',
